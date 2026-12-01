@@ -1,6 +1,42 @@
 {
   "items": [
     {
+      "id": "2026-12-01-openai-elevated-errors-with-chatgpt-conversations-and-cod",
+      "date": "2026-12-01",
+      "name": "Elevated errors with ChatGPT conversations and Codex thread creation and resumption",
+      "vendor": "OpenAI",
+      "type": "launch",
+      "summary": "<b>Status: Identified</b><br /><br />We have identified that users are experiencing elevated errors for the impacted services.\n\nWe are working on implementing a mitigation.<br /><br /><b>Affected components</b>\n         ",
+      "sources": [
+        {
+          "title": "OpenAI source",
+          "url": "https://status.openai.com//incidents/01M8S0Z6V5Y4DN225ZCHTWNE3Z"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-12-01-openai-errors-viewing-api-usage",
+      "date": "2026-12-01",
+      "name": "Errors viewing API usage",
+      "vendor": "OpenAI",
+      "type": "launch",
+      "summary": "<b>Status: Resolved</b><br /><br />We’ve resolved the errors affecting the API usage dashboard and Organization Usage API for date ranges that include December 1 (UTC). We’re continuing to verify usage data for some affe",
+      "sources": [
+        {
+          "title": "OpenAI source",
+          "url": "https://status.openai.com//incidents/01M8R1HB3Z8JBC95KCZCD4DBJA"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
       "id": "2026-11-30-aws-amazon-connect-customer-now-supports-embedding-ste",
       "date": "2026-11-30",
       "name": "Amazon Connect Customer now supports embedding step-by-step guides on your website",
@@ -70,6 +106,150 @@
       "impact": 5,
       "risk": 3,
       "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-11-30-openai-netomi-unlocks-the-agentic-web-for-the-enterprise",
+      "date": "2026-11-30",
+      "name": "Netomi unlocks the agentic web for the enterprise",
+      "vendor": "OpenAI",
+      "type": "upgrade",
+      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+      "sources": [
+        {
+          "title": "OpenAI source",
+          "url": "https://openai.com/business/customer-stories/netomi-2026"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-11-30-openai-elevated-errors-in-chatgpt",
+      "date": "2026-11-30",
+      "name": "Elevated errors in ChatGPT",
+      "vendor": "OpenAI",
+      "type": "launch",
+      "summary": "<b>Status: Resolved</b><br /><br />All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.<br /><br /><b>Affected components</b>\n          <ul>\n          <li>V",
+      "sources": [
+        {
+          "title": "OpenAI source",
+          "url": "https://status.openai.com//incidents/01M8Q3A3E2TK4QGQPWT2TBS7YZ"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-11-30-aws-aws-interconnect-last-mile-is-now-generally-availa",
+      "date": "2026-11-30",
+      "name": "AWS Interconnect - last mile is now generally available with AT&T",
+      "vendor": "AWS",
+      "type": "pricing",
+      "summary": "<p>Today, AWS announced the general availability of AWS Interconnect - last mile with AT&amp;T. You can now connect your data center, branch office, or colocation facility to AWS through AT&amp;T's network.</p> \n<p>AWS I",
+      "sources": [
+        {
+          "title": "AWS source",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/interconnect-last-mile-ga-att/"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-11-30-aws-amazon-ebs-announces-adaptive-volumes-that-charge-",
+      "date": "2026-11-30",
+      "name": "Amazon EBS announces Adaptive Volumes that charge for the storage you use, not the volume size you provision",
+      "vendor": "AWS",
+      "type": "pricing",
+      "summary": "<p>Amazon EBS announces Adaptive Volumes, the only cloud block storage that charges for the data stored on each volume, not the size you provision. Now you can size an Adaptive Volume for future growth without paying for",
+      "sources": [
+        {
+          "title": "AWS source",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-adaptive-volumes"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-11-30-aws-amazon-ebs-now-supports-multi-availability-zone-vo",
+      "date": "2026-11-30",
+      "name": "Amazon EBS now supports multi-Availability Zone volumes",
+      "vendor": "AWS",
+      "type": "pricing",
+      "summary": "<p>Amazon EBS now supports multi-Availability Zone volumes for increased resilience within a Region. EBS has always replicated your data within a single-Availability Zone (AZ) and now with multi-AZ volumes your data is s",
+      "sources": [
+        {
+          "title": "AWS source",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-multi-az-volumes"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-11-30-aws-aws-elastic-disaster-recovery-now-supports-amazon-",
+      "date": "2026-11-30",
+      "name": "AWS Elastic Disaster Recovery now supports Amazon EBS multi-AZ volumes",
+      "vendor": "AWS",
+      "type": "launch",
+      "summary": "<p>AWS Elastic Disaster Recovery (AWS DRS) now supports Amazon EBS multi-AZ volumes, which synchronously replicate every write across two Availability Zones in the same Region. EBS multi-AZ protects your workload across ",
+      "sources": [
+        {
+          "title": "AWS source",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-drs-supports-ebs-multi-az/"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-11-30-aws-reintroducing-aws-amplify-for-web-apps-that-go-liv",
+      "date": "2026-11-30",
+      "name": "Reintroducing AWS Amplify for web apps that go live in under a minute",
+      "vendor": "AWS",
+      "type": "pricing",
+      "summary": "<p>AWS Amplify now gives you hosting, a PostgreSQL database, authentication, and an autogenerated Data API in one service. You go from code to a live URL in under a minute with your framework of choice, including full se",
+      "sources": [
+        {
+          "title": "AWS source",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/reintroducing-aws-amplify-for-web-apps/"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-11-30-crewai-1-15-46",
+      "date": "2026-11-30",
+      "name": "1.15.46",
+      "vendor": "CrewAI",
+      "type": "launch",
+      "summary": "<h2>What's Changed</h2>\n<h3>Features</h3>\n<ul>\n<li>Add Jev Choice decision tool</li>\n<li>Create a temporary account when deploy or evals need a login</li>\n<li>Answer human feedback in chat and skip classification for exa",
+      "sources": [
+        {
+          "title": "CrewAI source",
+          "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.46"
+        }
+      ],
+      "impact": 3,
+      "risk": 3,
+      "audience": "dev",
       "tags": []
     },
     {
@@ -893,186 +1073,6 @@
         {
           "title": "AWS source",
           "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-ai-asset-cataloging/"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-11-29-aws-aws-introduces-forward-deployed-engineering-compet",
-      "date": "2026-11-29",
-      "name": "AWS introduces Forward Deployed Engineering Competency for Services Partners",
-      "vendor": "AWS",
-      "type": "pricing",
-      "summary": "<p>AWS announces the new AWS Forward Deployed Engineering (FDE) Competency, which recognizes Services Partners that deliver production agentic AI systems through AWS-credentialed Forward Deployed Engineers. The competenc",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/fde-competency-services-partners/"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-11-27-aws-amazon-timestream-for-influxdb-3-now-supports-hete",
-      "date": "2026-11-27",
-      "name": "Amazon Timestream for InfluxDB 3 now supports heterogeneous clusters",
-      "vendor": "AWS",
-      "type": "pricing",
-      "summary": "<p>Amazon Timestream for InfluxDB 3 now supports heterogeneous clusters, which let you assign a different instance size to each node role in an InfluxDB 3 Enterprise cluster. You can size the writer, reader, and compacto",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/influxdb-heterogeneous-cluster/"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-11-27-aws-amazon-cloudwatch-announces-basic-opentelemetry-en",
-      "date": "2026-11-27",
-      "name": "Amazon CloudWatch announces basic OpenTelemetry enrichment at no additional cost",
-      "vendor": "AWS",
-      "type": "pricing",
-      "summary": "<p>Amazon CloudWatch now offers basic OpenTelemetry enrichment for AWS service metrics at no additional cost. Basic enrichment turns the metrics that AWS services publish to CloudWatch into OpenTelemetry data points you ",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-opentelemetry-enrichment/"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-11-27-aws-amazon-neptune-introduces-neptune-graph-sessions-s",
-      "date": "2026-11-27",
-      "name": "Amazon Neptune introduces Neptune Graph Sessions, smaller graphs designed for agents that scale to zero and resume automatically",
-      "vendor": "AWS",
-      "type": "pricing",
-      "summary": "<p><a href=\"https://aws.amazon.com/neptune/\">Amazon Neptune</a> now supports Neptune Graph Sessions, a compute mode designed for agents that scales memory and CPU automatically and scales to zero when idle. You can give ",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-neptune-graph-sessions-generally-available"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-11-26-aws-amazon-rds-for-postgresql-supports-minor-versions-",
-      "date": "2026-11-26",
-      "name": "Amazon RDS for PostgreSQL supports minor versions 18.7, 17.12, 16.16, 15.20, and 14.25",
-      "vendor": "AWS",
-      "type": "pricing",
-      "summary": "<p><a href=\"https://aws.amazon.com/rds/postgresql/\" rel=\"noopener noreferrer\" target=\"_blank\">Amazon Relational Database Service (RDS) for PostgreSQL</a> now supports the latest minor versions 18.7, 17.12, 16.16, 15.20, ",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-rds-postgresql-18-7-17-12-16-16-15-20-14-25/"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-11-25-openai-elevated-errors-with-codex-github-reviews-and-pull",
-      "date": "2026-11-25",
-      "name": "Elevated errors with Codex GitHub reviews and pull request merges",
-      "vendor": "OpenAI",
-      "type": "launch",
-      "summary": "<b>Status: Monitoring</b><br /><br />GitHub reports that the service disruption affecting pull requests and webhooks has been mitigated. We are monitoring Codex automated pull request reviews and merge operations to conf",
-      "sources": [
-        {
-          "title": "OpenAI source",
-          "url": "https://status.openai.com//incidents/01M89RGC3STKK2MT53TXHFMY4H"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-11-25-openai-chatgpt-chatgpt-work-and-codex-cloud-are-experienc",
-      "date": "2026-11-25",
-      "name": "ChatGPT, ChatGPT Work, and Codex Cloud are experiencing elevated conversation errors",
-      "vendor": "OpenAI",
-      "type": "launch",
-      "summary": "<b>Status: Resolved</b><br /><br />All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.<br /><br /><b>Affected components</b>\n          <ul>\n          <li>C",
-      "sources": [
-        {
-          "title": "OpenAI source",
-          "url": "https://status.openai.com//incidents/01M898HVZGXFV2XC4775CG9GF8"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-11-25-aws-aws-lambda-now-supports-orchestrating-microvms-wit",
-      "date": "2026-11-25",
-      "name": "AWS Lambda now supports orchestrating MicroVMs with Lambda durable functions",
-      "vendor": "AWS",
-      "type": "launch",
-      "summary": "<p>Today, AWS announces a developer preview of a new extension for orchestrating <a href=\"https://aws.amazon.com/lambda/lambda-microvms/\">Lambda MicroVMs</a> with <a href=\"https://aws.amazon.com/lambda/lambda-durable-fun",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/lambda-durable-microvm/"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-11-25-aws-amazon-cloudwatch-omni-now-integrates-with-pagerdu",
-      "date": "2026-11-25",
-      "name": "Amazon CloudWatch Omni now integrates with PagerDuty",
-      "vendor": "AWS",
-      "type": "upgrade",
-      "summary": "<p>Amazon CloudWatch Omni alerts can now automatically create PagerDuty incidents, so notifications flow directly into your existing incident management workflows. This reduces mean time to resolution (MTTR) by eliminati",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-omni-pagerduty/"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-11-25-aws-amazon-ec2-m8g-instances-are-now-available-in-isra",
-      "date": "2026-11-25",
-      "name": "Amazon EC2 M8g instances are now available in Israel (Tel Aviv)",
-      "vendor": "AWS",
-      "type": "launch",
-      "summary": "<p>Starting today, Amazon Elastic Compute Cloud (Amazon EC2) M8g instances are available in the Israel (Tel Aviv) region. These instances are powered by AWS Graviton4 processors and deliver up to 30% better performance c",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ec2-m8g-instances-telaviv-region/"
         }
       ],
       "impact": 5,
