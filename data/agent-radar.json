@@ -1,6 +1,60 @@
 {
   "items": [
     {
+      "id": "2026-12-03-openai-intuit-and-openai-build-nightfalcon-to-secure-comp",
+      "date": "2026-12-03",
+      "name": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "vendor": "OpenAI",
+      "type": "launch",
+      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+      "sources": [
+        {
+          "title": "OpenAI source",
+          "url": "https://openai.com/business/customer-stories/intuit"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-12-03-openai-pillsbury-is-rethinking-access-to-its-collective-l",
+      "date": "2026-12-03",
+      "name": "Pillsbury is rethinking access to its collective legal knowledge",
+      "vendor": "OpenAI",
+      "type": "launch",
+      "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+      "sources": [
+        {
+          "title": "OpenAI source",
+          "url": "https://openai.com/business/customer-stories/pillsbury"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-12-03-crewai-1-15-49",
+      "date": "2026-12-03",
+      "name": "1.15.49",
+      "vendor": "CrewAI",
+      "type": "upgrade",
+      "summary": "<h2>What's Changed</h2>\n<h3>Bug Fixes</h3>\n<ul>\n<li>Fix agent to offer state tools only when the agent may change a field.</li>\n<li>Fix RAG to parse BOM-prefixed XML bodies instead of reopening the source.</li>\n<li>Fix t",
+      "sources": [
+        {
+          "title": "CrewAI source",
+          "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.49"
+        }
+      ],
+      "impact": 3,
+      "risk": 3,
+      "audience": "dev",
+      "tags": []
+    },
+    {
       "id": "2026-12-02-openai-elevated-errors-with-chatgpt-conversations",
       "date": "2026-12-02",
       "name": "Elevated errors with ChatGPT conversations",
@@ -232,6 +286,42 @@
       "impact": 3,
       "risk": 3,
       "audience": "dev",
+      "tags": []
+    },
+    {
+      "id": "2026-12-02-openai-momentic-builds-software-tests-that-adapt-as-produ",
+      "date": "2026-12-02",
+      "name": "Momentic builds software tests that adapt as products change",
+      "vendor": "OpenAI",
+      "type": "upgrade",
+      "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+      "sources": [
+        {
+          "title": "OpenAI source",
+          "url": "https://openai.com/business/customer-stories/momentic"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-12-02-aws-aws-cloud-wan-now-supports-policy-dry-run",
+      "date": "2026-12-02",
+      "name": "AWS Cloud WAN now supports Policy Dry Run",
+      "vendor": "AWS",
+      "type": "upgrade",
+      "summary": "<p>AWS Cloud WAN now supports Policy Dry Run. You can preview the impact of a core network policy change before it goes live. As global networks grow across Regions, segments, and hybrid connections, one policy update ca",
+      "sources": [
+        {
+          "title": "AWS source",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-cloud-wan-policy-dry-run/"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
       "tags": []
     },
     {
@@ -983,96 +1073,6 @@
         {
           "title": "OpenAI source",
           "url": "https://status.openai.com//incidents/01M8Q3A3E2TK4QGQPWT2TBS7YZ"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-11-30-aws-aws-interconnect-last-mile-is-now-generally-availa",
-      "date": "2026-11-30",
-      "name": "AWS Interconnect - last mile is now generally available with AT&T",
-      "vendor": "AWS",
-      "type": "pricing",
-      "summary": "<p>Today, AWS announced the general availability of AWS Interconnect - last mile with AT&amp;T. You can now connect your data center, branch office, or colocation facility to AWS through AT&amp;T's network.</p> \n<p>AWS I",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/interconnect-last-mile-ga-att/"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-11-30-aws-amazon-ebs-announces-adaptive-volumes-that-charge-",
-      "date": "2026-11-30",
-      "name": "Amazon EBS announces Adaptive Volumes that charge for the storage you use, not the volume size you provision",
-      "vendor": "AWS",
-      "type": "pricing",
-      "summary": "<p>Amazon EBS announces Adaptive Volumes, the only cloud block storage that charges for the data stored on each volume, not the size you provision. Now you can size an Adaptive Volume for future growth without paying for",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-adaptive-volumes"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-11-30-aws-amazon-ebs-now-supports-multi-availability-zone-vo",
-      "date": "2026-11-30",
-      "name": "Amazon EBS now supports multi-Availability Zone volumes",
-      "vendor": "AWS",
-      "type": "pricing",
-      "summary": "<p>Amazon EBS now supports multi-Availability Zone volumes for increased resilience within a Region. EBS has always replicated your data within a single-Availability Zone (AZ) and now with multi-AZ volumes your data is s",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-multi-az-volumes"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-11-30-aws-aws-elastic-disaster-recovery-now-supports-amazon-",
-      "date": "2026-11-30",
-      "name": "AWS Elastic Disaster Recovery now supports Amazon EBS multi-AZ volumes",
-      "vendor": "AWS",
-      "type": "launch",
-      "summary": "<p>AWS Elastic Disaster Recovery (AWS DRS) now supports Amazon EBS multi-AZ volumes, which synchronously replicate every write across two Availability Zones in the same Region. EBS multi-AZ protects your workload across ",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-drs-supports-ebs-multi-az/"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-11-30-aws-reintroducing-aws-amplify-for-web-apps-that-go-liv",
-      "date": "2026-11-30",
-      "name": "Reintroducing AWS Amplify for web apps that go live in under a minute",
-      "vendor": "AWS",
-      "type": "pricing",
-      "summary": "<p>AWS Amplify now gives you hosting, a PostgreSQL database, authentication, and an autogenerated Data API in one service. You go from code to a live URL in under a minute with your framework of choice, including full se",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/reintroducing-aws-amplify-for-web-apps/"
         }
       ],
       "impact": 5,
