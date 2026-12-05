@@ -1,6 +1,60 @@
 {
   "items": [
     {
+      "id": "2026-12-05-openai-elevated-error-rates-in-the-agents-api",
+      "date": "2026-12-05",
+      "name": "Elevated error rates in the Agents API",
+      "vendor": "OpenAI",
+      "type": "launch",
+      "summary": "<b>Status: Monitoring</b><br /><br />We’ve applied a mitigation and error rates in the Agents API have decreased. We’re monitoring to make sure the improvement holds.<br /><br /><b>Affected components</b>\n          <ul>\n",
+      "sources": [
+        {
+          "title": "OpenAI source",
+          "url": "https://status.openai.com//incidents/01M91KSA0G2CSC3N9HSRBXSWJC"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-12-04-aws-aws-interconnect-last-mile-is-now-generally-availa",
+      "date": "2026-12-04",
+      "name": "AWS Interconnect - last mile is now generally available with Megaport",
+      "vendor": "AWS",
+      "type": "pricing",
+      "summary": "<p>Today, AWS announced the general availability of AWS Interconnect - last mile with Megaport. You can now connect your data center, branch office, or colocation facility to AWS through Megaport's network of more than 1",
+      "sources": [
+        {
+          "title": "AWS source",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-ga-megaport/"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-12-04-crewai-1-15-50",
+      "date": "2026-12-04",
+      "name": "1.15.50",
+      "vendor": "CrewAI",
+      "type": "launch",
+      "summary": "<h2>What's Changed</h2>\n<h3>Features</h3>\n<ul>\n<li>Add approval stand-in to specify reason for resumed call</li>\n</ul>\n<h3>Bug Fixes</h3>\n<ul>\n<li>Fix preservation of any-value schemas in strict anyof/oneof</li>\n<li>Fix ",
+      "sources": [
+        {
+          "title": "CrewAI source",
+          "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.50"
+        }
+      ],
+      "impact": 3,
+      "risk": 3,
+      "audience": "dev",
+      "tags": []
+    },
+    {
       "id": "2026-12-03-openai-intuit-and-openai-build-nightfalcon-to-secure-comp",
       "date": "2026-12-03",
       "name": "Intuit and OpenAI build NightFalcon to secure complex workflows",
@@ -317,6 +371,24 @@
         {
           "title": "AWS source",
           "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-cloud-wan-policy-dry-run/"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-12-02-aws-aws-codedeploy-agent-now-supports-macos",
+      "date": "2026-12-02",
+      "name": "AWS CodeDeploy agent now supports macOS",
+      "vendor": "AWS",
+      "type": "pricing",
+      "summary": "<p>AWS CodeDeploy now supports macOS in CodeDeploy agent version 2.1.2 and later, extending deployment capabilities beyond Linux and Windows. CodeDeploy is a fully managed deployment service that automates software deplo",
+      "sources": [
+        {
+          "title": "AWS source",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-codedeploy-agent-now-supports-macos/"
         }
       ],
       "impact": 5,
@@ -1001,78 +1073,6 @@
         {
           "title": "AWS source",
           "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-cdk-proactive-controls/"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-11-30-aws-aws-quick-now-catches-what-changes-in-your-work-an",
-      "date": "2026-11-30",
-      "name": "AWS Quick now catches what changes in your work and follows up the way you would (Preview)",
-      "vendor": "AWS",
-      "type": "pricing",
-      "summary": "<p>Today, AWS announces that AWS Quick now proactively assists with the changes that affect your work, catching what matters and doing the follow-up the way you would without needing a prompt. Quick already answers your ",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-proactive-capabilities/"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-11-30-aws-new-features-for-aws-quick-include-kiro-integratio",
-      "date": "2026-11-30",
-      "name": "New features for AWS Quick include Kiro integration and a shared license",
-      "vendor": "AWS",
-      "type": "pricing",
-      "summary": "<p>Today, AWS launches a deeper integration between AWS Quick and Kiro, making it easier for every user to do their best work with the right tool for each task. Kiro is the agentic engineering system for developers who c",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-kiro-integration-shared-license/"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-11-30-openai-netomi-unlocks-the-agentic-web-for-the-enterprise",
-      "date": "2026-11-30",
-      "name": "Netomi unlocks the agentic web for the enterprise",
-      "vendor": "OpenAI",
-      "type": "upgrade",
-      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
-      "sources": [
-        {
-          "title": "OpenAI source",
-          "url": "https://openai.com/business/customer-stories/netomi-2026"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-11-30-openai-elevated-errors-in-chatgpt",
-      "date": "2026-11-30",
-      "name": "Elevated errors in ChatGPT",
-      "vendor": "OpenAI",
-      "type": "launch",
-      "summary": "<b>Status: Resolved</b><br /><br />All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.<br /><br /><b>Affected components</b>\n          <ul>\n          <li>V",
-      "sources": [
-        {
-          "title": "OpenAI source",
-          "url": "https://status.openai.com//incidents/01M8Q3A3E2TK4QGQPWT2TBS7YZ"
         }
       ],
       "impact": 5,
