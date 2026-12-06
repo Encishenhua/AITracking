@@ -1,6 +1,42 @@
 {
   "items": [
     {
+      "id": "2026-12-06-openai-delayed-sign-in-verification-in-chatgpt",
+      "date": "2026-12-06",
+      "name": "Delayed sign-in verification in ChatGPT",
+      "vendor": "OpenAI",
+      "type": "launch",
+      "summary": "<b>Status: Resolved</b><br /><br />All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.<br /><br /><b>Affected components</b>\n          <ul>\n          <li>L",
+      "sources": [
+        {
+          "title": "OpenAI source",
+          "url": "https://status.openai.com//incidents/01M94FTRJS73YW2AP7XEB4WSES"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-12-06-openai-elevated-errors-in-chatgpt-conversations",
+      "date": "2026-12-06",
+      "name": "Elevated errors in ChatGPT conversations",
+      "vendor": "OpenAI",
+      "type": "launch",
+      "summary": "<b>Status: Resolved</b><br /><br />All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.<br /><br /><b>Affected components</b>\n          <ul>\n          <li>C",
+      "sources": [
+        {
+          "title": "OpenAI source",
+          "url": "https://status.openai.com//incidents/01M944191D1M1Z7RX5S060K8Y5"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
       "id": "2026-12-05-openai-elevated-error-rates-in-the-agents-api",
       "date": "2026-12-05",
       "name": "Elevated error rates in the Agents API",
@@ -52,6 +88,24 @@
       "impact": 3,
       "risk": 3,
       "audience": "dev",
+      "tags": []
+    },
+    {
+      "id": "2026-12-04-aws-glm-5-4-by-z-ai-is-now-generally-available-on-amaz",
+      "date": "2026-12-04",
+      "name": "GLM 5.4 by Z.ai is now generally available on Amazon Bedrock",
+      "vendor": "AWS",
+      "type": "pricing",
+      "summary": "<p>Amazon Bedrock now supports GLM 5.4 from Z.ai, a model that extends coding beyond traditional software development to tasks such as building games, creating videos, and designing 3D and mechanical models. Customers us",
+      "sources": [
+        {
+          "title": "AWS source",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
       "tags": []
     },
     {
@@ -1019,60 +1073,6 @@
         {
           "title": "AWS source",
           "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/memory-optimized-ec2-x9g-x9gd-instances/"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-12-01-aws-amazon-cloudwatch-omni-now-includes-agent-experime",
-      "date": "2026-12-01",
-      "name": "Amazon CloudWatch Omni now includes agent experiments, agent cost, and SLOs",
-      "vendor": "AWS",
-      "type": "launch",
-      "summary": "<p>Amazon CloudWatch Omni now includes agent experiments, agent cost visibility (in preview), Service Level Objectives (SLOs). With these features, teams can catch agent quality regressions before release, understand age",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudwatch-omni-agent-observability-v2/"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-11-30-aws-amazon-connect-customer-now-supports-embedding-ste",
-      "date": "2026-11-30",
-      "name": "Amazon Connect Customer now supports embedding step-by-step guides on your website",
-      "vendor": "AWS",
-      "type": "launch",
-      "summary": "<p>Amazon Connect Customer now lets you embed step-by-step guides in pages on your website, giving your customers a full-page experience for workflows such as claims submissions and loan applications. Step-by-step guides",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/connect-customer-embed-guides-website/"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-11-30-aws-aws-cloudformation-and-cdk-expand-aws-managed-proa",
-      "date": "2026-11-30",
-      "name": "AWS CloudFormation and CDK expand AWS-managed proactive controls for data protection and business continuity",
-      "vendor": "AWS",
-      "type": "launch",
-      "summary": "<p>AWS CloudFormation and AWS CDK now support 88 new AWS-managed proactive controls for data protection and business continuity. The controls help your developers and AI agents that deploy with CloudFormation and AWS CDK",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-cdk-proactive-controls/"
         }
       ],
       "impact": 5,
