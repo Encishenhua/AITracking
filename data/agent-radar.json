@@ -1,6 +1,24 @@
 {
   "items": [
     {
+      "id": "2026-12-07-openai-elevated-errors-with-chatgpt-conversations",
+      "date": "2026-12-07",
+      "name": "Elevated errors with ChatGPT conversations",
+      "vendor": "OpenAI",
+      "type": "launch",
+      "summary": "<b>Status: Monitoring</b><br /><br />We’ve applied a mitigation and are monitoring the affected services to confirm recovery.<br /><br /><b>Affected components</b>\n          <ul>\n          <li>Conversations (Operational)",
+      "sources": [
+        {
+          "title": "OpenAI source",
+          "url": "https://status.openai.com//incidents/01M9771AXPCZWVY3RR7NRE11N6"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
       "id": "2026-12-06-openai-delayed-sign-in-verification-in-chatgpt",
       "date": "2026-12-06",
       "name": "Delayed sign-in verification in ChatGPT",
@@ -1055,24 +1073,6 @@
         {
           "title": "AWS source",
           "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-credential-daemon/"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-12-01-aws-introducing-memory-optimized-amazon-ec2-x9g-and-x9",
-      "date": "2026-12-01",
-      "name": "Introducing memory-optimized Amazon EC2 X9g and X9gd instances",
-      "vendor": "AWS",
-      "type": "launch",
-      "summary": "<p>AWS is announcing the general availability of new memory-optimized Amazon EC2 X9g and X9gd instances. X9g and X9gd instances are powered by AWS Graviton5 processors that deliver up to 25% better compute performance th",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/memory-optimized-ec2-x9g-x9gd-instances/"
         }
       ],
       "impact": 5,
