@@ -1,6 +1,78 @@
 {
   "items": [
     {
+      "id": "2026-12-09-openai-how-mazda-and-openai-are-rethinking-automotive-des",
+      "date": "2026-12-09",
+      "name": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "vendor": "OpenAI",
+      "type": "upgrade",
+      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+      "sources": [
+        {
+          "title": "OpenAI source",
+          "url": "https://openai.com/index/mazda-openai-automotive-design-astra"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-12-09-aws-amazon-redshift-simplifies-federated-permissions-s",
+      "date": "2026-12-09",
+      "name": "Amazon Redshift simplifies federated permissions setup across multiple warehouses",
+      "vendor": "AWS",
+      "type": "launch",
+      "summary": "<p>Amazon Redshift now simplifies federated permissions setup and supports trusted identity propagation (TIP) across warehouses. With this simplified setup, you register a warehouse to use federated permissions and defin",
+      "sources": [
+        {
+          "title": "AWS source",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/redshift-federated-permissions-multi-warehouse"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-12-09-aws-amazon-rds-for-sql-server-supports-byom-major-vers",
+      "date": "2026-12-09",
+      "name": "Amazon RDS for SQL Server supports BYOM major version upgrade and Developer Edition snapshot restore",
+      "vendor": "AWS",
+      "type": "pricing",
+      "summary": "<p><a href=\"https://aws.amazon.com/rds/sqlserver/\" rel=\"noopener noreferrer\" target=\"_blank\">Amazon Relational Database Service (Amazon RDS) for SQL Server</a> now supports major version upgrades for Bring Your Own Media",
+      "sources": [
+        {
+          "title": "AWS source",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/rds-sql-server-byom-and-developer-edition-enhancements/"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-12-09-aws-amazon-eks-cluster-insights-now-provides-ca-rotati",
+      "date": "2026-12-09",
+      "name": "Amazon EKS Cluster Insights now provides CA rotation worker node status",
+      "vendor": "AWS",
+      "type": "launch",
+      "summary": "<p><a href=\"https://aws.amazon.com/eks/\">Amazon Elastic Kubernetes Service (Amazon EKS)</a> now includes a cluster insight that shows whether your worker nodes are ready for a certificate authority (CA) rotation. Cluster",
+      "sources": [
+        {
+          "title": "AWS source",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/eks-cluster-insights-ca-rotation-status/"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
       "id": "2026-12-08-openai-elevated-errors-with-chatgpt-conversations",
       "date": "2026-12-08",
       "name": "Elevated errors with ChatGPT conversations",
@@ -191,6 +263,24 @@
         {
           "title": "AWS source",
           "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/s3-tables-cloudwatch-metrics/"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-12-08-aws-amazon-ecs-now-provides-quick-search-in-the-aws-ma",
+      "date": "2026-12-08",
+      "name": "Amazon ECS now provides Quick Search in the AWS Management Console",
+      "vendor": "AWS",
+      "type": "launch",
+      "summary": "<p><a href=\"https://aws.amazon.com/ecs/\">Amazon Elastic Container Service</a> (Amazon ECS) now provides Quick Search in the AWS Management Console, a single entry point to find any Amazon ECS resource by its ID, ARN, or ",
+      "sources": [
+        {
+          "title": "AWS source",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ecs-console-quick-search/"
         }
       ],
       "impact": 5,
@@ -983,96 +1073,6 @@
         {
           "title": "AWS source",
           "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-assurance-ga/"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-12-01-aws-introducing-aws-continuum-for-software-supply-chai",
-      "date": "2026-12-01",
-      "name": "Introducing AWS Continuum for software supply chain (Preview)",
-      "vendor": "AWS",
-      "type": "pricing",
-      "summary": "<p>Today, AWS announces the preview of AWS Continuum for software supply chain, a capability of AWS Continuum that helps protect developers and AI agents from supply chain attacks, so teams can build on open source with ",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-software-supply-chain-preview/"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-12-01-aws-amazon-ergo-open-weight-foundation-model-is-now-av",
-      "date": "2026-12-01",
-      "name": "Amazon Ergo open weight foundation model is now available on Amazon Bedrock",
-      "vendor": "AWS",
-      "type": "upgrade",
-      "summary": "<p>Amazon Ergo, an open weight foundation model for software engineering and agentic AI workflows, is now available on Amazon Bedrock. It combines fast task completion and low cost per task with Amazon Bedrock’s enterpri",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-12-01-aws-aws-agent-registry-now-includes-fleet-view-for-cen",
-      "date": "2026-12-01",
-      "name": "AWS Agent Registry now includes fleet view for centralized agent governance",
-      "vendor": "AWS",
-      "type": "pricing",
-      "summary": "<p>AWS Agent Registry now includes new capabilities for fleet view, which gives platform administrators one view of every agent running across their AWS organization, with risk signals, one-click quarantine and discovery",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-agent-registry-fleet-view-governance/"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-12-01-aws-amazon-bedrock-agentcore-runtime-now-supports-stra",
-      "date": "2026-12-01",
-      "name": "Amazon Bedrock AgentCore runtime now supports Strands Box",
-      "vendor": "AWS",
-      "type": "pricing",
-      "summary": "<p>Today, Amazon Bedrock AgentCore runtime announces support for Strands Box, the open source sandbox that confines AI agents and governs their actions with policies written in Dogwood, an open source policy language for",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-runtime-strands-box/"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-12-01-aws-amazon-bedrock-agentcore-adds-cost-visibility-for-",
-      "date": "2026-12-01",
-      "name": "Amazon Bedrock AgentCore adds cost visibility for every agent and fleet, plus lower-cost evaluations",
-      "vendor": "AWS",
-      "type": "pricing",
-      "summary": "<p>Today at AWS re:Invent, AWS announced new cost visibility capabilities for Amazon Bedrock AgentCore, helping organizations monitor, allocate, and optimize AI agent spending at scale. Unlike traditional applications, A",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-agent-fleet-cost-visibility/"
         }
       ],
       "impact": 5,
