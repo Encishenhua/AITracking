@@ -1,6 +1,204 @@
 {
   "items": [
     {
+      "id": "2026-12-11-openai-elevated-errors-with-chatgpt-conversations-on-busi",
+      "date": "2026-12-11",
+      "name": "Elevated errors with ChatGPT conversations on Business, Education and Team plans, and Work",
+      "vendor": "OpenAI",
+      "type": "launch",
+      "summary": "<b>Status: Resolved</b><br /><br />All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.<br /><br /><b>Affected components</b>\n          <ul>\n          <li>C",
+      "sources": [
+        {
+          "title": "OpenAI source",
+          "url": "https://status.openai.com//incidents/01M9JGQ2Q4W0YCBJ9Y7MK83G1A"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-12-11-openai-elevated-errors-with-codex-and-chatgpt-conversatio",
+      "date": "2026-12-11",
+      "name": "Elevated errors with Codex and ChatGPT conversations",
+      "vendor": "OpenAI",
+      "type": "launch",
+      "summary": "<b>Status: Resolved</b><br /><br />All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.",
+      "sources": [
+        {
+          "title": "OpenAI source",
+          "url": "https://status.openai.com//incidents/01M9HNXJMJS7GX6CTBV93TCCWH"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-12-10-aws-amazon-opensearch-service-supports-intelligent-ing",
+      "date": "2026-12-10",
+      "name": "Amazon OpenSearch Service supports intelligent ingestion of structured data from Amazon S3",
+      "vendor": "AWS",
+      "type": "launch",
+      "summary": "<p>Amazon OpenSearch Service managed domains now support intelligent ingestion for structured data in Amazon S3. Intelligent ingestion is a native capability that makes data searchable in your domain without building or ",
+      "sources": [
+        {
+          "title": "AWS source",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-opensearch-intelligent-ingestion-domain-structured-data-s3"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-12-10-aws-aws-quick-is-now-available-in-the-south-america-s-",
+      "date": "2026-12-10",
+      "name": "AWS Quick is now available in the South America (São Paulo) Region",
+      "vendor": "AWS",
+      "type": "launch",
+      "summary": "<p>You can now use AWS Quick in the South America (São Paulo) Region. In this Region, business teams now get chat, research, agents, and spaces, alongside the dashboards already available there.</p> \n<p>Ask questions acr",
+      "sources": [
+        {
+          "title": "AWS source",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-available-in-south-america-sao-paulo-region/"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-12-10-aws-aws-quick-is-now-available-in-the-asia-pacific-mum",
+      "date": "2026-12-10",
+      "name": "AWS Quick is now available in the Asia Pacific (Mumbai) Region",
+      "vendor": "AWS",
+      "type": "launch",
+      "summary": "<p>You can now use AWS Quick in the Asia Pacific (Mumbai) Region. In this Region, business teams now get chat, research, agents, and spaces, alongside the dashboards already available there.</p> \n<p>Ask questions across ",
+      "sources": [
+        {
+          "title": "AWS source",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-asia-pacific-mumbai-region/"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-12-10-aws-aws-quick-is-now-available-in-the-europe-paris-reg",
+      "date": "2026-12-10",
+      "name": "AWS Quick is now available in the Europe (Paris) Region",
+      "vendor": "AWS",
+      "type": "launch",
+      "summary": "<p>You can now use AWS Quick in the Europe (Paris) Region. In this Region, business teams now get chat, research, agents, and spaces, alongside the dashboards already available there.</p> \n<p>Ask questions across your bu",
+      "sources": [
+        {
+          "title": "AWS source",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-available-europe-paris-region/"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-12-10-aws-aws-advanced-rust-driver-wrapper-is-generally-avai",
+      "date": "2026-12-10",
+      "name": "AWS Advanced Rust Driver Wrapper is generally available",
+      "vendor": "AWS",
+      "type": "launch",
+      "summary": "<p>The Amazon Web Services (AWS) Advanced Rust Driver Wrapper is now generally available for use with Amazon RDS and Amazon Aurora PostgreSQL and MySQL-compatible databases. This advanced database driver reduces RDS Blue",
+      "sources": [
+        {
+          "title": "AWS source",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-rust-driver-wrapper-ga/"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-12-10-aws-amazon-neptune-announces-neptunememory-open-source",
+      "date": "2026-12-10",
+      "name": "Amazon Neptune announces NeptuneMemory, open source persistent memory for AI agents",
+      "vendor": "AWS",
+      "type": "upgrade",
+      "summary": "<p>Today we are announcing the release of NeptuneMemory, an open source, graph-based memory system that gives AI agents long-term memory across sessions, teams, and projects. Most agents start every session from nothing.",
+      "sources": [
+        {
+          "title": "AWS source",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/neptunememory-amazon-neptune/"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-12-10-aws-route-53-resolver-endpoints-is-now-available-on-se",
+      "date": "2026-12-10",
+      "name": "Route 53 Resolver endpoints is now  available on Second Generation Outpost",
+      "vendor": "AWS",
+      "type": "pricing",
+      "summary": "<p>Amazon Route 53 Resolver endpoints are now available on multi-rack second-generation AWS Outposts racks. Enabling managed DNS resolution between your Outpost and your on-premises network, and it runs locally on the Ou",
+      "sources": [
+        {
+          "title": "AWS source",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/route-53-resolver-outpost-gen-2/"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-12-10-aws-amazon-ses-introduces-autonomous-replies-to-enable",
+      "date": "2026-12-10",
+      "name": "Amazon SES introduces Autonomous Replies to enable AI-powered email conversations",
+      "vendor": "AWS",
+      "type": "pricing",
+      "summary": "<p>Amazon Simple Email Service (Amazon SES) today announces Autonomous Replies, a new capability that enables businesses to transform email communications into intelligent, two-way conversations powered by their AI agent",
+      "sources": [
+        {
+          "title": "AWS source",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-autonomous-replies/"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-12-10-aws-amazon-aurora-dsql-now-supports-point-in-time-reco",
+      "date": "2026-12-10",
+      "name": "Amazon Aurora DSQL now supports point-in-time recovery",
+      "vendor": "AWS",
+      "type": "pricing",
+      "summary": "<p><a href=\"https://aws.amazon.com/rds/aurora/dsql/?refid=f1097432-a884-4027-abe8-3dbd6d9c5cdc\">Amazon Aurora DSQL</a> is a serverless, distributed SQL database built for the highest levels of availability and virtually ",
+      "sources": [
+        {
+          "title": "AWS source",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-point-in-time-recovery/"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
       "id": "2026-12-09-openai-how-mazda-and-openai-are-rethinking-automotive-des",
       "date": "2026-12-09",
       "name": "How Mazda and OpenAI are rethinking automotive design with Astra",
@@ -875,204 +1073,6 @@
         {
           "title": "AWS source",
           "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-data-groups/"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-12-02-aws-aurora-postgresql-now-supports-integration-with-am",
-      "date": "2026-12-02",
-      "name": "Aurora PostgreSQL now supports integration with Amazon S3 Tables (Preview)",
-      "vendor": "AWS",
-      "type": "upgrade",
-      "summary": "<p>Amazon Aurora PostgreSQL integration with Amazon S3 Tables is now available in preview. The integration is fully managed and continuously replicates operational data from Aurora PostgreSQL into S3 Tables as Apache Ice",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-s3-tables-preview/"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-12-02-aws-aws-ai-factories-now-bring-anthropic-and-openai-mo",
-      "date": "2026-12-02",
-      "name": "AWS AI Factories now bring Anthropic and OpenAI models to customers’ own data centers",
-      "vendor": "AWS",
-      "type": "launch",
-      "summary": "<p>AWS AI Factories now offer Anthropic Claude and OpenAI models through Amazon Bedrock, with inference running in customers’ own data centers. AWS AI Factories provide dedicated, fully managed AI infrastructure and AWS ",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-12-02-crewai-1-15-48",
-      "date": "2026-12-02",
-      "name": "1.15.48",
-      "vendor": "CrewAI",
-      "type": "upgrade",
-      "summary": "<h2>What's Changed</h2>\n<h3>Features</h3>\n<ul>\n<li>Keep tool calls and results across conversational turns (<a class=\"issue-link js-issue-link\" href=\"https://github.com/crewAIInc/crewAI/pull/10026\">#10026</a>)</li>\n<li>P",
-      "sources": [
-        {
-          "title": "CrewAI source",
-          "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.48"
-        }
-      ],
-      "impact": 3,
-      "risk": 3,
-      "audience": "dev",
-      "tags": []
-    },
-    {
-      "id": "2026-12-02-openai-momentic-builds-software-tests-that-adapt-as-produ",
-      "date": "2026-12-02",
-      "name": "Momentic builds software tests that adapt as products change",
-      "vendor": "OpenAI",
-      "type": "upgrade",
-      "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
-      "sources": [
-        {
-          "title": "OpenAI source",
-          "url": "https://openai.com/business/customer-stories/momentic"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-12-02-aws-aws-cloud-wan-now-supports-policy-dry-run",
-      "date": "2026-12-02",
-      "name": "AWS Cloud WAN now supports Policy Dry Run",
-      "vendor": "AWS",
-      "type": "upgrade",
-      "summary": "<p>AWS Cloud WAN now supports Policy Dry Run. You can preview the impact of a core network policy change before it goes live. As global networks grow across Regions, segments, and hybrid connections, one policy update ca",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-cloud-wan-policy-dry-run/"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-12-02-aws-aws-codedeploy-agent-now-supports-macos",
-      "date": "2026-12-02",
-      "name": "AWS CodeDeploy agent now supports macOS",
-      "vendor": "AWS",
-      "type": "pricing",
-      "summary": "<p>AWS CodeDeploy now supports macOS in CodeDeploy agent version 2.1.2 and later, extending deployment capabilities beyond Linux and Windows. CodeDeploy is a fully managed deployment service that automates software deplo",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-codedeploy-agent-now-supports-macos/"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-12-01-openai-elevated-errors-with-chatgpt-conversations-and-cod",
-      "date": "2026-12-01",
-      "name": "Elevated errors with ChatGPT conversations and Codex thread creation and resumption",
-      "vendor": "OpenAI",
-      "type": "launch",
-      "summary": "<b>Status: Identified</b><br /><br />We have identified that users are experiencing elevated errors for the impacted services.\n\nWe are working on implementing a mitigation.<br /><br /><b>Affected components</b>\n         ",
-      "sources": [
-        {
-          "title": "OpenAI source",
-          "url": "https://status.openai.com//incidents/01M8S0Z6V5Y4DN225ZCHTWNE3Z"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-12-01-openai-errors-viewing-api-usage",
-      "date": "2026-12-01",
-      "name": "Errors viewing API usage",
-      "vendor": "OpenAI",
-      "type": "launch",
-      "summary": "<b>Status: Resolved</b><br /><br />We’ve resolved the errors affecting the API usage dashboard and Organization Usage API for date ranges that include December 1 (UTC). We’re continuing to verify usage data for some affe",
-      "sources": [
-        {
-          "title": "OpenAI source",
-          "url": "https://status.openai.com//incidents/01M8R1HB3Z8JBC95KCZCD4DBJA"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-12-01-openai-degraded-performance-with-dots-and-chat",
-      "date": "2026-12-01",
-      "name": "Degraded performance with Dots and Chat",
-      "vendor": "OpenAI",
-      "type": "launch",
-      "summary": "<b>Status: Resolved</b><br /><br />A fix has been deployed and all affected services are operating normally again.<br /><br /><b>Affected components</b>\n          <ul>\n          <li>Conversations (Operational)</li>\n<li>C",
-      "sources": [
-        {
-          "title": "OpenAI source",
-          "url": "https://status.openai.com//incidents/01M8SCPQM8AA90GBT7FDYV7M0Q"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-12-01-aws-amazon-bedrock-agentcore-harness-now-supports-amaz",
-      "date": "2026-12-01",
-      "name": "Amazon Bedrock AgentCore harness now supports Amazon Ergo",
-      "vendor": "AWS",
-      "type": "upgrade",
-      "summary": "<p>Today, the managed agent harness in AgentCore supports Ergo from Amazon, on Bedrock. Ergo is a fast, cost effective open weight reasoning model built for software engineering and agentic work. Developers can set amazo",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-harness-amazon-ergo/"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-12-01-aws-announcing-aws-assurance-an-ai-powered-compliance-",
-      "date": "2026-12-01",
-      "name": "Announcing AWS Assurance, an AI-powered compliance service for continuous monitoring and audit readiness",
-      "vendor": "AWS",
-      "type": "launch",
-      "summary": "<p>Today, AWS announces the general availability of AWS Assurance, an AI-powered compliance service that removes the manual toil of evidence collection and helps governance, risk, and compliance (GRC) teams stay audit-re",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-assurance-ga/"
         }
       ],
       "impact": 5,
