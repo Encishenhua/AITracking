@@ -37,6 +37,114 @@
       "tags": []
     },
     {
+      "id": "2026-12-11-aws-openai-gpt-6-3-astra-is-generally-available-on-ama",
+      "date": "2026-12-11",
+      "name": "OpenAI GPT-6.3 Astra is generally available on Amazon Bedrock",
+      "vendor": "AWS",
+      "type": "pricing",
+      "summary": "<p>Today, AWS announces the general availability of OpenAI GPT-6.3 Astra, the new flagship model for complex coding, visual design, and professional work, on Amazon Bedrock. The successor to GPT-6.2 Astra, it's smarter, ",
+      "sources": [
+        {
+          "title": "AWS source",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-12-11-aws-amazon-aurora-dsql-now-supports-aws-cloudformation",
+      "date": "2026-12-11",
+      "name": "Amazon Aurora DSQL now supports AWS CloudFormation for CDC streams",
+      "vendor": "AWS",
+      "type": "pricing",
+      "summary": "<p><a href=\"https://aws.amazon.com/rds/aurora/dsql/\">Amazon Aurora DSQL</a> now supports AWS CloudFormation for change data capture (CDC) streams. With the new AWS::DSQL::Stream resource, you can manage CDC streams as co",
+      "sources": [
+        {
+          "title": "AWS source",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-cloudformation-cdc-streams/"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-12-11-aws-aws-network-load-balancer-now-supports-quic-connec",
+      "date": "2026-12-11",
+      "name": "AWS Network Load Balancer now supports QUIC Connection ID Encryption",
+      "vendor": "AWS",
+      "type": "pricing",
+      "summary": "<p>AWS Network Load Balancer (NLB) now supports QUIC Connection ID (CID) Encryption, which protects session privacy by encrypting the routing information carried in QUIC Connection IDs. This capability builds on NLB's QU",
+      "sources": [
+        {
+          "title": "AWS source",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/nlb-supports-quic-cid-encryption/"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-12-11-aws-aws-sign-in-now-supports-interface-vpc-endpoints-i",
+      "date": "2026-12-11",
+      "name": "AWS Sign-In now supports interface VPC endpoints in AWS GovCloud (US) Regions",
+      "vendor": "AWS",
+      "type": "pricing",
+      "summary": "<p>AWS Sign-In now supports interface VPC endpoints in the AWS GovCloud (US-East) and AWS GovCloud (US-West) Regions. You can access AWS Sign-In endpoints from your Amazon VPC or connected on-premises network without sen",
+      "sources": [
+        {
+          "title": "AWS source",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-sign-in-vpc-govcloud-us/"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-12-11-aws-aws-iam-extends-the-no-cost-unused-access-analyzer",
+      "date": "2026-12-11",
+      "name": "AWS IAM extends the no-cost unused access analyzer to all accounts that disable role manager",
+      "vendor": "AWS",
+      "type": "pricing",
+      "summary": "<p>Starting today, AWS Identity and Access Management (IAM) provides every account that disables role manager with a <a href=\"https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_create_role-manager_least-privilege.",
+      "sources": [
+        {
+          "title": "AWS source",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-extends-no-cost-analyzer/"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-12-11-crewai-1-15-52",
+      "date": "2026-12-11",
+      "name": "1.15.52",
+      "vendor": "CrewAI",
+      "type": "launch",
+      "summary": "<h2>What's Changed</h2>\n<h3>Features</h3>\n<ul>\n<li>Add native async execution to JevDecisionTool</li>\n<li>Wire notebooks into rag data type discovery</li>\n<li>Graduate conversational agents and agent projects from experi",
+      "sources": [
+        {
+          "title": "CrewAI source",
+          "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.52"
+        }
+      ],
+      "impact": 3,
+      "risk": 3,
+      "audience": "dev",
+      "tags": []
+    },
+    {
       "id": "2026-12-10-aws-amazon-opensearch-service-supports-intelligent-ing",
       "date": "2026-12-10",
       "name": "Amazon OpenSearch Service supports intelligent ingestion of structured data from Amazon S3",
@@ -199,6 +307,24 @@
       "tags": []
     },
     {
+      "id": "2026-12-10-aws-aws-healthomics-now-supports-g7-and-g7e-instances",
+      "date": "2026-12-10",
+      "name": "AWS HealthOmics now supports G7 and G7e instances",
+      "vendor": "AWS",
+      "type": "pricing",
+      "summary": "<p>AWS HealthOmics now supports G7 and G7e instances, powered by NVIDIA RTX PRO 4500 and RTX PRO 6000 Blackwell Server Edition GPUs, respectively. Compared with G6 instances, G7 instances provide more GPU memory and high",
+      "sources": [
+        {
+          "title": "AWS source",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/healthomics-g7-g7e-instances/"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
       "id": "2026-12-09-openai-how-mazda-and-openai-are-rethinking-automotive-des",
       "date": "2026-12-09",
       "name": "How Mazda and OpenAI are rethinking automotive design with Astra",
@@ -263,6 +389,24 @@
         {
           "title": "AWS source",
           "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/eks-cluster-insights-ca-rotation-status/"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-12-09-aws-aws-cloudformation-now-supports-organization-wide-",
+      "date": "2026-12-09",
+      "name": "AWS CloudFormation now supports organization-wide private type sharing",
+      "vendor": "AWS",
+      "type": "launch",
+      "summary": "<p>AWS CloudFormation now lets you register a private resource type once and share it with accounts across your organization in AWS Organizations, without registering it again in each account. CloudFormation is an infras",
+      "sources": [
+        {
+          "title": "AWS source",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-registry-org-sharing/"
         }
       ],
       "impact": 5,
@@ -929,150 +1073,6 @@
         {
           "title": "AWS source",
           "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ops-agent-code-change-analysis/"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-12-02-aws-announcing-database-branching-for-amazon-aurora-po",
-      "date": "2026-12-02",
-      "name": "Announcing database branching for Amazon Aurora PostgreSQL (Preview)",
-      "vendor": "AWS",
-      "type": "launch",
-      "summary": "<p>Today, AWS announces the preview of database branching for Amazon Aurora PostgreSQL, letting developers and AI coding agents safely test database changes against production data before shipping them. With branching, e",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-12-02-aws-simplify-your-network-operations-with-aws-ops-agen",
-      "date": "2026-12-02",
-      "name": "Simplify your network operations with AWS Ops Agent for networking, now available in preview",
-      "vendor": "AWS",
-      "type": "launch",
-      "summary": "<p>Today, AWS announces the preview of AWS Ops Agent for networking, an AWS networking specialist in AWS Ops Agent that helps you troubleshoot connectivity, strengthen network security, and improve network resiliency acr",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-AWS-ops-agent-for-networking-preview/"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-12-02-aws-aws-ops-agent-for-finops-preview-formerly-known-as",
-      "date": "2026-12-02",
-      "name": "AWS Ops Agent for FinOps (Preview. Formerly known as AWS FinOps Agent) now works across your AWS Organization",
-      "vendor": "AWS",
-      "type": "launch",
-      "summary": "<p>AWS Ops Agent for FinOps (preview) investigates cost anomalies, answers cost questions and runs recurring cost reports for FinOps and finance teams.</p> \n<p>You can now set up one agent for your whole AWS Organization",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-finops/"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-12-02-aws-aws-ops-agent-integrates-with-well-architected-opt",
-      "date": "2026-12-02",
-      "name": "AWS Ops Agent integrates with Well-Architected optimization",
-      "vendor": "AWS",
-      "type": "launch",
-      "summary": "<p>AWS Ops Agent (formerly DevOps Agent) integrates with Well-Architected optimization, a service provided by AWS Support, to provide recommendations across cost, security, resilience, and performance.</p> \n<p>It priorit",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/well-architected-optimization/"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-12-02-aws-aws-ops-agent-adds-constellations-for-cross-team-i",
-      "date": "2026-12-02",
-      "name": "AWS Ops Agent  adds constellations for cross-team incident response",
-      "vendor": "AWS",
-      "type": "launch",
-      "summary": "<p>AWS Ops Agent (formerly known as AWS DevOps Agent) now supports constellations for cross-team incident management. With constellations, AWS Ops Agent coordinates investigations across your teams and applications. It l",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-constellations/"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-12-02-aws-aws-ops-agent-adds-expertise-for-networking-ai-fin",
-      "date": "2026-12-02",
-      "name": "AWS Ops Agent adds expertise for networking, AI, FinOps, and architecture",
-      "vendor": "AWS",
-      "type": "launch",
-      "summary": "<p>AWS Ops Agent (formerly AWS DevOps Agent) now goes deeper into networking, AI workload operations, FinOps, and Well-Architected optimization. It applies this expertise across chat, investigations, and improvements, wi",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-adds-domain-expertise/"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-12-02-aws-aws-ops-agent-adds-directed-mitigation-plans-to-sp",
-      "date": "2026-12-02",
-      "name": "AWS Ops Agent adds directed mitigation plans to speed up incident response",
-      "vendor": "AWS",
-      "type": "launch",
-      "summary": "<p>AWS Ops Agent (formerly AWS DevOps Agent) now guides you through executing the mitigation plan so you can move from root cause to resolution faster while staying in control.</p> \n<p>Finding the root cause is only part",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-directed-mitigation-plans/"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-12-02-aws-announcing-data-groups-to-simplify-multi-tenancy-i",
-      "date": "2026-12-02",
-      "name": "Announcing data groups to simplify multi-tenancy in Amazon Aurora (Preview)",
-      "vendor": "AWS",
-      "type": "launch",
-      "summary": "<p>Today, AWS announces the preview of data groups for Amazon Aurora PostgreSQL, giving multi-tenant application developers control over individual tenants' data within a shared Aurora cluster. Data groups make multi-ten",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-data-groups/"
         }
       ],
       "impact": 5,
