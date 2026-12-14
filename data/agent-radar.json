@@ -1,6 +1,24 @@
 {
   "items": [
     {
+      "id": "2026-12-13-openai-elevated-error-rates-in-chatgpt-codex",
+      "date": "2026-12-13",
+      "name": "Elevated error rates in ChatGPT, Codex",
+      "vendor": "OpenAI",
+      "type": "launch",
+      "summary": "<b>Status: Monitoring</b><br /><br />We’ve applied a mitigation and are monitoring the affected services to confirm recovery.<br /><br /><b>Affected components</b>\n          <ul>\n          <li>Codex on Web (Degraded perf",
+      "sources": [
+        {
+          "title": "OpenAI source",
+          "url": "https://status.openai.com//incidents/01M9RNR3B60NGC52DM88NQ673R"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
       "id": "2026-12-11-openai-elevated-errors-with-chatgpt-conversations-on-busi",
       "date": "2026-12-11",
       "name": "Elevated errors with ChatGPT conversations on Business, Education and Team plans, and Work",
@@ -1055,24 +1073,6 @@
         {
           "title": "OpenAI source",
           "url": "https://status.openai.com//incidents/01M8T24AK7PJH9Z9TBXH58SY6X"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-12-02-aws-aws-ops-agent-code-change-risk-analysis-is-now-gen",
-      "date": "2026-12-02",
-      "name": "AWS Ops Agent code change risk analysis is now generally available",
-      "vendor": "AWS",
-      "type": "pricing",
-      "summary": "<p>AWS Ops Agent (formerly DevOps Agent) code change risk analysis is now generally available. It reviews code changes for production risks before they are deployed, using the code dependencies and application topology t",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ops-agent-code-change-analysis/"
         }
       ],
       "impact": 5,
