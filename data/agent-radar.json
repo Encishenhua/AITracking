@@ -1,6 +1,312 @@
 {
   "items": [
     {
+      "id": "2026-12-18-openai-issue-creating-new-support-requests",
+      "date": "2026-12-18",
+      "name": "Issue creating new support requests",
+      "vendor": "OpenAI",
+      "type": "upgrade",
+      "summary": "<b>Status: Monitoring</b><br /><br />New support requests continue to be processed. We are working to identify and recover requests affected by the earlier disruption. Some customers may experience longer response times ",
+      "sources": [
+        {
+          "title": "OpenAI source",
+          "url": "https://status.openai.com//incidents/01MA37A2APHTRAC9CNQQN6MNJP"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-12-17-openai-elevated-errors-with-chatgpt-conversations",
+      "date": "2026-12-17",
+      "name": "Elevated errors with ChatGPT conversations",
+      "vendor": "OpenAI",
+      "type": "launch",
+      "summary": "<b>Status: Resolved</b><br /><br />All affected services are operating normally again.<br /><br /><b>Affected components</b>\n          <ul>\n          <li>Conversations (Operational)</li>\n          </ul>",
+      "sources": [
+        {
+          "title": "OpenAI source",
+          "url": "https://status.openai.com//incidents/01MA2FKGW2GF5JCKBP5WPB5PNC"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-12-17-aws-apache-iceberg-materialized-views-now-build-entire",
+      "date": "2026-12-17",
+      "name": "Apache Iceberg materialized views now build entire data lake pipelines in SQL and run queries up to 9x faster",
+      "vendor": "AWS",
+      "type": "launch",
+      "summary": "<p>AWS announces the ability to build an entire data lake pipeline in SQL with Apache Iceberg materialized views. A materialized view precomputes a query and stores the result as an Apache Iceberg table in the AWS Glue D",
+      "sources": [
+        {
+          "title": "AWS source",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/iceberg-materialized-views-for-data-pipelines/"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-12-17-aws-aws-cloudformation-introduces-stack-alias-to-simpl",
+      "date": "2026-12-17",
+      "name": "AWS CloudFormation introduces stack alias to simplify stack renaming",
+      "vendor": "AWS",
+      "type": "launch",
+      "summary": "<p>AWS CloudFormation now supports stack alias, a simple way to rename your stacks without touching the resources they manage. You can give any existing stack a new name in a single step and update that name as many time",
+      "sources": [
+        {
+          "title": "AWS source",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudformation-stack-aliases/"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-12-17-aws-amazon-connect-expands-answering-machine-detection",
+      "date": "2026-12-17",
+      "name": "Amazon Connect expands Answering Machine Detection to all outbound calls",
+      "vendor": "AWS",
+      "type": "launch",
+      "summary": "<p>Amazon Connect now offers Answering Machine Detection (AMD) for agent-initiated outbound calls and agent-first callbacks. Previously available only for Outbound Campaigns and Customer First Callbacks, AMD is now suppo",
+      "sources": [
+        {
+          "title": "AWS source",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-answering-machine-detection/"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-12-17-aws-amazon-connect-customer-now-provides-visibility-in",
+      "date": "2026-12-17",
+      "name": "Amazon Connect Customer now provides visibility into AI agent traces and flow logs for self-service chat",
+      "vendor": "AWS",
+      "type": "pricing",
+      "summary": "<p>Amazon Connect Customer now provides AI agent traces and flow logs for self-service chat interactions, so managers can review AI agent behaviors, diagnose issues, and improve customer experiences. Managers can view tr",
+      "sources": [
+        {
+          "title": "AWS source",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-visibility-ai-agents-self-service-chat-traces-flow-logs/"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-12-17-aws-amazon-evs-now-supports-i7ie-metal-24xl-instances-",
+      "date": "2026-12-17",
+      "name": "Amazon EVS now supports i7ie.metal-24xl instances and introduces the Amazon EVS Sizer",
+      "vendor": "AWS",
+      "type": "launch",
+      "summary": "<p>Today, we're announcing that Amazon Elastic VMware Service (Amazon EVS) now supports the i7ie.metal-24xl Amazon Elastic Compute Cloud (Amazon EC2) bare metal instance type. We're also launching the Amazon EVS Sizer, a",
+      "sources": [
+        {
+          "title": "AWS source",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-evs-i7ie-metal-24xl-sizer/"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-12-17-aws-amazon-cloudwatch-now-supports-aws-config-configur",
+      "date": "2026-12-17",
+      "name": "Amazon CloudWatch now supports AWS Config configuration items",
+      "vendor": "AWS",
+      "type": "pricing",
+      "summary": "<p><a href=\"https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/WhatIsCloudWatchLogs.html\" target=\"_blank\">Amazon CloudWatch</a> now supports ingestion of <a href=\"https://docs.aws.amazon.com/config/latest/developer",
+      "sources": [
+        {
+          "title": "AWS source",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudwatch-aws-config-items/"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-12-17-aws-aws-announces-payment-threshold-to-help-customers-",
+      "date": "2026-12-17",
+      "name": "AWS announces Payment Threshold to help customers anticipate unexpected charges",
+      "vendor": "AWS",
+      "type": "pricing",
+      "summary": "<p>Starting today, eligible customers paying by credit or debit card can view their Payment Threshold on the Payments page of the AWS Billing and Cost Management console. Your Payment Threshold is the amount of usage AWS",
+      "sources": [
+        {
+          "title": "AWS source",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-payment-threshold/"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-12-17-aws-amazon-ec2-c9g-c9gd-m9g-and-m9gd-instances-are-now",
+      "date": "2026-12-17",
+      "name": "Amazon EC2 C9g, C9gd, M9g, and M9gd instances are now available in AWS Asia Pacific (Mumbai) region",
+      "vendor": "AWS",
+      "type": "pricing",
+      "summary": "<p>Starting today, Amazon Elastic Compute Cloud (Amazon EC2) C9g, C9gd, M9g, and M9gd instances are available in the AWS Asia Pacific (Mumbai) region. These instances are powered by AWS Graviton5 processors, the fifth ge",
+      "sources": [
+        {
+          "title": "AWS source",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c9g-m9g-instances-aws-asia-pacific-mumbai/"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-12-17-aws-amazon-workspaces-applications-adds-storage-connec",
+      "date": "2026-12-17",
+      "name": "Amazon WorkSpaces Applications adds storage connector re-authentication",
+      "vendor": "AWS",
+      "type": "launch",
+      "summary": "<p>Amazon WorkSpaces Applications now supports re-authentication for external storage connectors, allowing customers to require users to re-authenticate their Google Drive and Microsoft OneDrive credentials at the start ",
+      "sources": [
+        {
+          "title": "AWS source",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/appstream-2-0-storage-re-authentication/"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-12-17-aws-amazon-rds-for-db2-now-supports-cloudwatch-databas",
+      "date": "2026-12-17",
+      "name": "Amazon RDS for Db2 now supports CloudWatch Database Insights",
+      "vendor": "AWS",
+      "type": "pricing",
+      "summary": "<p>Amazon Relational Database Service (Amazon RDS) for Db2 now supports Amazon CloudWatch Database Insights – Standard and Advanced modes. You can now monitor your RDS for Db2 instances in one view, with curated dashboar",
+      "sources": [
+        {
+          "title": "AWS source",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-db2-cloudwatch-database-insights"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-12-17-aws-amazon-polly-adds-6-new-languages-and-eleven-new-v",
+      "date": "2026-12-17",
+      "name": "Amazon Polly adds 6 new languages and eleven new voices to the Generative engine",
+      "vendor": "AWS",
+      "type": "pricing",
+      "summary": "<p>Today, we are announcing the general availability of 6 new languages and eleven new voices on the Amazon Polly Generative engine. Each new language comes with one voice: Slovak (Lubomír), Galician (Tereixa), Hungarian",
+      "sources": [
+        {
+          "title": "AWS source",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/polly-adds-six-languages-voices/"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-12-17-aws-amazon-connect-customer-now-supports-persisted-flo",
+      "date": "2026-12-17",
+      "name": "Amazon Connect Customer now supports persisted flow attributes",
+      "vendor": "AWS",
+      "type": "upgrade",
+      "summary": "<p>Amazon Connect Customer now supports persisted flow attributes, enabling you to capture information such as a customer verification result once and reuse it across your customer experience flows and modules during the",
+      "sources": [
+        {
+          "title": "AWS source",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-customer-persist-flow-attributes/"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-12-17-aws-aws-deadline-cloud-now-supports-comfyui",
+      "date": "2026-12-17",
+      "name": "AWS Deadline Cloud now supports ComfyUI",
+      "vendor": "AWS",
+      "type": "launch",
+      "summary": "<p>AWS Deadline Cloud now supports ComfyUI with a new submitter that lets you send ComfyUI workflows to Deadline Cloud as render jobs. Deadline Cloud is a fully managed service that helps teams run compute-intensive work",
+      "sources": [
+        {
+          "title": "AWS source",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-deadline-cloud-now-supports-comfyui/"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-12-17-aws-amazon-sagemaker-ai-flexible-training-plans-now-su",
+      "date": "2026-12-17",
+      "name": "Amazon SageMaker AI Flexible Training Plans now support cross-account sharing with AWS RAM",
+      "vendor": "AWS",
+      "type": "launch",
+      "summary": "<p>Amazon SageMaker AI Flexible Training Plans now integrate with AWS Resource Access Manager (AWS RAM), so you can share a training plan you own with other AWS accounts in your organization. Teams in those accounts can ",
+      "sources": [
+        {
+          "title": "AWS source",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-training-plans-ram-sharing/"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-12-17-aws-aws-waf-now-detects-agentic-offensive-framework-in",
+      "date": "2026-12-17",
+      "name": "AWS WAF now detects Agentic Offensive Framework infrastructure",
+      "vendor": "AWS",
+      "type": "pricing",
+      "summary": "<p>Today AWS WAF updated the IP reputation list managed rule group to help customers detect IP addresses associated with Agentic Offensive Frameworks (AOFs), including ARTEX, Cairn, CyberStrike, CyberStrike AI, HexStrike",
+      "sources": [
+        {
+          "title": "AWS source",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-detects-agentic-frameworks/"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
       "id": "2026-12-16-openai-some-private-plugin-skills-may-not-load-in-chatgpt",
       "date": "2026-12-16",
       "name": "Some private plugin skills may not load in ChatGPT",
@@ -191,6 +497,78 @@
         {
           "title": "AWS source",
           "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-identity-center-multiple-idps/"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-12-16-aws-amazon-ec2-high-memory-u7i-instances-now-available",
+      "date": "2026-12-16",
+      "name": "Amazon EC2 High Memory U7i instances now available in AWS Asia Pacific (Thailand) region",
+      "vendor": "AWS",
+      "type": "upgrade",
+      "summary": "<p>Amazon EC2 High Memory U7i-8TB instances (u7i-8tb.112xlarge) are now available in the AWS Asia Pacific (Thailand) region. U7i instances are part of the AWS 7th generation and are powered by custom fourth generation In",
+      "sources": [
+        {
+          "title": "AWS source",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-u7i-instances-thailand/"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-12-16-aws-aws-clean-rooms-supports-larger-worker-types-up-to",
+      "date": "2026-12-16",
+      "name": "AWS Clean Rooms supports larger worker types up to 32 vCPU for PySpark",
+      "vendor": "AWS",
+      "type": "upgrade",
+      "summary": "<p>AWS Clean Rooms now supports <a href=\"https://docs.aws.amazon.com/clean-rooms/latest/userguide/run-jobs-with-analysis-template.html\" rel=\"noopener noreferrer\" target=\"_blank\">larger worker types</a> of up to 32 vCPUs ",
+      "sources": [
+        {
+          "title": "AWS source",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-clean-rooms-32-vcpu-worker-types-pyspark"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-12-16-aws-amazon-msk-replicator-is-now-available-in-aws-euro",
+      "date": "2026-12-16",
+      "name": "Amazon MSK Replicator is now available in AWS European Sovereign Cloud (Germany) region",
+      "vendor": "AWS",
+      "type": "pricing",
+      "summary": "<p>You can now use Amazon MSK Replicator in the AWS European Sovereign Cloud (Germany) region to replicate streaming data across <a href=\"https://aws.amazon.com/msk/\">Amazon MSK</a> clusters, and from external Apache Kaf",
+      "sources": [
+        {
+          "title": "AWS source",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-msk-replicator-additional-aws-region-european-sovereign-cloud"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-12-16-aws-amazon-emr-on-ec2-is-now-available-in-middle-east-",
+      "date": "2026-12-16",
+      "name": "Amazon EMR on EC2 is now available in Middle East (Saudi Arabia) and South America (Chile)",
+      "vendor": "AWS",
+      "type": "launch",
+      "summary": "<p>Amazon EMR on EC2 is now available in the Middle East (Saudi Arabia) and South America (Chile) AWS Regions, enabling customers in these geographies to run big data processing workloads closer to their data sources and",
+      "sources": [
+        {
+          "title": "AWS source",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/emr-ec2-saudi-arabia-chile/"
         }
       ],
       "impact": 5,
@@ -695,384 +1073,6 @@
         {
           "title": "AWS source",
           "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/dynamodb-mrsc-convert-tables-data/"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-12-14-aws-aws-codebuild-now-supports-lambda-microvm-compute",
-      "date": "2026-12-14",
-      "name": "AWS CodeBuild now supports Lambda MicroVM compute",
-      "vendor": "AWS",
-      "type": "pricing",
-      "summary": "<p>AWS CodeBuild is a fully managed continuous integration service that compiles source code, runs tests, and produces software packages that are ready to deploy. AWS CodeBuild customers can now use Lambda MicroVMs to bu",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/codebuild-lambda-microvm-support/"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-12-14-aws-the-aws-assistant-now-provides-general-guidance-to",
-      "date": "2026-12-14",
-      "name": "The AWS assistant now provides general guidance to AWS Management Console users without IAM permissions",
-      "vendor": "AWS",
-      "type": "upgrade",
-      "summary": "<p>Starting today, the AWS assistant provides guidance based on public AWS knowledge to all AWS Management Console users, without requiring them to set up AWS Identity and Access Management (IAM) permissions. There's no ",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-assistant-without-iam-permissions/"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-12-14-aws-amazon-bedrock-adds-claude-sonnet-5-5-and-claude-h",
-      "date": "2026-12-14",
-      "name": "Amazon Bedrock adds Claude Sonnet 5.5 and Claude Haiku 5.5 in-region support in the UK (London)",
-      "vendor": "AWS",
-      "type": "launch",
-      "summary": "<p>Amazon Bedrock now adds in-region inference support for Claude Sonnet 5.5 and Claude Haiku 5.5 in the UK (London) Region. Customers in regulated industries, including financial services, healthcare, and the public sec",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-55-uk-london/"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-12-14-aws-amazon-s3-express-one-zone-is-now-available-in-6-a",
-      "date": "2026-12-14",
-      "name": "Amazon S3 Express One Zone is now available in 6 additional AWS Regions",
-      "vendor": "AWS",
-      "type": "pricing",
-      "summary": "<p>The Amazon S3 Express One Zone storage class is now available in 6 additional AWS Regions: Asia Pacific (Osaka), Europe (Milan), Israel (Tel Aviv), Asia Pacific (Hyderabad), Asia Pacific (Melbourne), and Asia Pacific ",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/s3-express-one-zone-6-additional-regions/"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-12-14-aws-aws-quick-adds-bi-migration-skill-for-tableau-and-",
-      "date": "2026-12-14",
-      "name": "AWS Quick adds BI migration skill for Tableau and Power BI dashboards",
-      "vendor": "AWS",
-      "type": "upgrade",
-      "summary": "<p>AWS Quick now includes BI migration, a built-in skill that rebuilds your Tableau and Power BI dashboards as analyses using datasets you already have in Quick. This helps reduce the manual work of rebuilding each dashb",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/quick-bi-migration-skill/"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-12-14-aws-aws-resilience-hub-adds-three-new-capabilities",
-      "date": "2026-12-14",
-      "name": "AWS Resilience Hub adds three new capabilities",
-      "vendor": "AWS",
-      "type": "launch",
-      "summary": "<p>The next generation of AWS Resilience Hub is a central location in AWS that helps platform engineering and site reliability teams assess and strengthen the resilience of their workloads running on AWS. It provides aut",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-resilience-hub-adds-three-new-capabilities/"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-12-13-openai-elevated-error-rates-in-chatgpt-codex",
-      "date": "2026-12-13",
-      "name": "Elevated error rates in ChatGPT, Codex",
-      "vendor": "OpenAI",
-      "type": "launch",
-      "summary": "<b>Status: Monitoring</b><br /><br />We’ve applied a mitigation and are monitoring the affected services to confirm recovery.<br /><br /><b>Affected components</b>\n          <ul>\n          <li>Codex on Web (Degraded perf",
-      "sources": [
-        {
-          "title": "OpenAI source",
-          "url": "https://status.openai.com//incidents/01M9RNR3B60NGC52DM88NQ673R"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-12-11-openai-elevated-errors-with-chatgpt-conversations-on-busi",
-      "date": "2026-12-11",
-      "name": "Elevated errors with ChatGPT conversations on Business, Education and Team plans, and Work",
-      "vendor": "OpenAI",
-      "type": "launch",
-      "summary": "<b>Status: Resolved</b><br /><br />All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.<br /><br /><b>Affected components</b>\n          <ul>\n          <li>C",
-      "sources": [
-        {
-          "title": "OpenAI source",
-          "url": "https://status.openai.com//incidents/01M9JGQ2Q4W0YCBJ9Y7MK83G1A"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-12-11-openai-elevated-errors-with-codex-and-chatgpt-conversatio",
-      "date": "2026-12-11",
-      "name": "Elevated errors with Codex and ChatGPT conversations",
-      "vendor": "OpenAI",
-      "type": "launch",
-      "summary": "<b>Status: Resolved</b><br /><br />All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.",
-      "sources": [
-        {
-          "title": "OpenAI source",
-          "url": "https://status.openai.com//incidents/01M9HNXJMJS7GX6CTBV93TCCWH"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-12-11-aws-openai-gpt-6-3-astra-is-generally-available-on-ama",
-      "date": "2026-12-11",
-      "name": "OpenAI GPT-6.3 Astra is generally available on Amazon Bedrock",
-      "vendor": "AWS",
-      "type": "pricing",
-      "summary": "<p>Today, AWS announces the general availability of OpenAI GPT-6.3 Astra, the new flagship model for complex coding, visual design, and professional work, on Amazon Bedrock. The successor to GPT-6.2 Astra, it's smarter, ",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-12-11-aws-amazon-aurora-dsql-now-supports-aws-cloudformation",
-      "date": "2026-12-11",
-      "name": "Amazon Aurora DSQL now supports AWS CloudFormation for CDC streams",
-      "vendor": "AWS",
-      "type": "pricing",
-      "summary": "<p><a href=\"https://aws.amazon.com/rds/aurora/dsql/\">Amazon Aurora DSQL</a> now supports AWS CloudFormation for change data capture (CDC) streams. With the new AWS::DSQL::Stream resource, you can manage CDC streams as co",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-cloudformation-cdc-streams/"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-12-11-aws-aws-network-load-balancer-now-supports-quic-connec",
-      "date": "2026-12-11",
-      "name": "AWS Network Load Balancer now supports QUIC Connection ID Encryption",
-      "vendor": "AWS",
-      "type": "pricing",
-      "summary": "<p>AWS Network Load Balancer (NLB) now supports QUIC Connection ID (CID) Encryption, which protects session privacy by encrypting the routing information carried in QUIC Connection IDs. This capability builds on NLB's QU",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/nlb-supports-quic-cid-encryption/"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-12-11-aws-aws-sign-in-now-supports-interface-vpc-endpoints-i",
-      "date": "2026-12-11",
-      "name": "AWS Sign-In now supports interface VPC endpoints in AWS GovCloud (US) Regions",
-      "vendor": "AWS",
-      "type": "pricing",
-      "summary": "<p>AWS Sign-In now supports interface VPC endpoints in the AWS GovCloud (US-East) and AWS GovCloud (US-West) Regions. You can access AWS Sign-In endpoints from your Amazon VPC or connected on-premises network without sen",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-sign-in-vpc-govcloud-us/"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-12-11-aws-aws-iam-extends-the-no-cost-unused-access-analyzer",
-      "date": "2026-12-11",
-      "name": "AWS IAM extends the no-cost unused access analyzer to all accounts that disable role manager",
-      "vendor": "AWS",
-      "type": "pricing",
-      "summary": "<p>Starting today, AWS Identity and Access Management (IAM) provides every account that disables role manager with a <a href=\"https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_create_role-manager_least-privilege.",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-extends-no-cost-analyzer/"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-12-11-crewai-1-15-52",
-      "date": "2026-12-11",
-      "name": "1.15.52",
-      "vendor": "CrewAI",
-      "type": "launch",
-      "summary": "<h2>What's Changed</h2>\n<h3>Features</h3>\n<ul>\n<li>Add native async execution to JevDecisionTool</li>\n<li>Wire notebooks into rag data type discovery</li>\n<li>Graduate conversational agents and agent projects from experi",
-      "sources": [
-        {
-          "title": "CrewAI source",
-          "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.52"
-        }
-      ],
-      "impact": 3,
-      "risk": 3,
-      "audience": "dev",
-      "tags": []
-    },
-    {
-      "id": "2026-12-10-aws-amazon-opensearch-service-supports-intelligent-ing",
-      "date": "2026-12-10",
-      "name": "Amazon OpenSearch Service supports intelligent ingestion of structured data from Amazon S3",
-      "vendor": "AWS",
-      "type": "launch",
-      "summary": "<p>Amazon OpenSearch Service managed domains now support intelligent ingestion for structured data in Amazon S3. Intelligent ingestion is a native capability that makes data searchable in your domain without building or ",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-opensearch-intelligent-ingestion-domain-structured-data-s3"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-12-10-aws-aws-quick-is-now-available-in-the-south-america-s-",
-      "date": "2026-12-10",
-      "name": "AWS Quick is now available in the South America (São Paulo) Region",
-      "vendor": "AWS",
-      "type": "launch",
-      "summary": "<p>You can now use AWS Quick in the South America (São Paulo) Region. In this Region, business teams now get chat, research, agents, and spaces, alongside the dashboards already available there.</p> \n<p>Ask questions acr",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-available-in-south-america-sao-paulo-region/"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-12-10-aws-aws-quick-is-now-available-in-the-asia-pacific-mum",
-      "date": "2026-12-10",
-      "name": "AWS Quick is now available in the Asia Pacific (Mumbai) Region",
-      "vendor": "AWS",
-      "type": "launch",
-      "summary": "<p>You can now use AWS Quick in the Asia Pacific (Mumbai) Region. In this Region, business teams now get chat, research, agents, and spaces, alongside the dashboards already available there.</p> \n<p>Ask questions across ",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-asia-pacific-mumbai-region/"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-12-10-aws-aws-quick-is-now-available-in-the-europe-paris-reg",
-      "date": "2026-12-10",
-      "name": "AWS Quick is now available in the Europe (Paris) Region",
-      "vendor": "AWS",
-      "type": "launch",
-      "summary": "<p>You can now use AWS Quick in the Europe (Paris) Region. In this Region, business teams now get chat, research, agents, and spaces, alongside the dashboards already available there.</p> \n<p>Ask questions across your bu",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-available-europe-paris-region/"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-12-10-aws-aws-advanced-rust-driver-wrapper-is-generally-avai",
-      "date": "2026-12-10",
-      "name": "AWS Advanced Rust Driver Wrapper is generally available",
-      "vendor": "AWS",
-      "type": "launch",
-      "summary": "<p>The Amazon Web Services (AWS) Advanced Rust Driver Wrapper is now generally available for use with Amazon RDS and Amazon Aurora PostgreSQL and MySQL-compatible databases. This advanced database driver reduces RDS Blue",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-rust-driver-wrapper-ga/"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-12-10-aws-amazon-neptune-announces-neptunememory-open-source",
-      "date": "2026-12-10",
-      "name": "Amazon Neptune announces NeptuneMemory, open source persistent memory for AI agents",
-      "vendor": "AWS",
-      "type": "upgrade",
-      "summary": "<p>Today we are announcing the release of NeptuneMemory, an open source, graph-based memory system that gives AI agents long-term memory across sessions, teams, and projects. Most agents start every session from nothing.",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/neptunememory-amazon-neptune/"
         }
       ],
       "impact": 5,
