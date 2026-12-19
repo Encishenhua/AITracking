@@ -19,6 +19,240 @@
       "tags": []
     },
     {
+      "id": "2026-12-18-openai-staying-in-the-loop-measuring-human-oversight-of-a",
+      "date": "2026-12-18",
+      "name": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "vendor": "OpenAI",
+      "type": "upgrade",
+      "summary": "<p>OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.</p>",
+      "sources": [
+        {
+          "title": "OpenAI source",
+          "url": "https://openai.com/index/human-oversight-of-ai-research"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-12-18-openai-elevated-errors-across-chatgpt-plans-plus-pro-busi",
+      "date": "2026-12-18",
+      "name": "Elevated errors across ChatGPT plans (Plus, Pro, Business, Team)",
+      "vendor": "OpenAI",
+      "type": "launch",
+      "summary": "<b>Status: Resolved</b><br /><br />ChatGPT conversations are operating normally again. We’re sorry for the disruption, and we appreciate your patience.<br /><br /><b>Affected components</b>\n          <ul>\n          <li>C",
+      "sources": [
+        {
+          "title": "OpenAI source",
+          "url": "https://status.openai.com//incidents/01MA4ZBEKATQ731FN6HPE08YQ9"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-12-18-aws-aws-control-tower-aft-1-25-0-adds-aws-european-sov",
+      "date": "2026-12-18",
+      "name": "AWS Control Tower AFT 1.25.0 adds AWS European Sovereign Cloud and security controls",
+      "vendor": "AWS",
+      "type": "launch",
+      "summary": "<p>AWS Control Tower Account Factory for Terraform (AFT) is now available in the AWS European Sovereign Cloud. AFT is an AWS solution that automates account provisioning and customization in AWS Control Tower environment",
+      "sources": [
+        {
+          "title": "AWS source",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-control-tower-aft/"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-12-18-aws-amazon-ec2-g7-instances-now-available-in-aws-govcl",
+      "date": "2026-12-18",
+      "name": "Amazon EC2 G7 instances now available in AWS GovCloud (US-West) Region",
+      "vendor": "AWS",
+      "type": "launch",
+      "summary": "<p>Amazon Elastic Compute Cloud (Amazon EC2) G7 instances powered by NVIDIA RTX PRO 4500 Blackwell Server Edition GPUs are now available in AWS GovCloud (US-West) Region. G7 instances deliver up to 4.6x AI inference perf",
+      "sources": [
+        {
+          "title": "AWS source",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-govcloud-west/"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-12-18-aws-amazon-ec2-g7-instances-now-available-in-additiona",
+      "date": "2026-12-18",
+      "name": "Amazon EC2 G7 instances now available in additional Regions",
+      "vendor": "AWS",
+      "type": "launch",
+      "summary": "<p>Amazon Elastic Compute Cloud (Amazon EC2) G7 instances powered by NVIDIA RTX PRO 4500 Blackwell Server Edition GPUs are now available in AWS Israel (Tel Aviv), Asia Pacific (Seoul, Tokyo) and Canada (Central) Regions.",
+      "sources": [
+        {
+          "title": "AWS source",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-additional-regions/"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-12-18-aws-aws-clean-rooms-supports-larger-worker-types-up-to",
+      "date": "2026-12-18",
+      "name": "AWS Clean Rooms supports larger worker types up to 32 vCPU for PySpark",
+      "vendor": "AWS",
+      "type": "upgrade",
+      "summary": "<p>AWS Clean Rooms now supports <a href=\"https://docs.aws.amazon.com/clean-rooms/latest/userguide/run-jobs-with-analysis-template.html\" rel=\"noopener noreferrer\" target=\"_blank\">larger worker types</a> of up to 32 vCPUs ",
+      "sources": [
+        {
+          "title": "AWS source",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-clean-rooms-32-vcpu-worker-types-pyspark/"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-12-18-aws-amazon-connect-customer-global-resiliency-now-move",
+      "date": "2026-12-18",
+      "name": "Amazon Connect Customer Global Resiliency now moves customer first callbacks to linked AWS Region during a region switch",
+      "vendor": "AWS",
+      "type": "launch",
+      "summary": "<p>Amazon Connect Customer Global Resiliency now moves queued customer first callbacks to your linked AWS Region during a region switch. End users who chose a callback instead of waiting on hold get their callback, regar",
+      "sources": [
+        {
+          "title": "AWS source",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-customer-global-resiliency-customer-first-callback"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-12-18-aws-amazon-ses-now-supports-automatic-domain-verificat",
+      "date": "2026-12-18",
+      "name": "Amazon SES now supports automatic domain verification with Domain Connect",
+      "vendor": "AWS",
+      "type": "launch",
+      "summary": "<p><a href=\"https://aws.amazon.com/ses/\">Amazon Simple Email Service (SES)</a> now supports domain verification using Domain Connect, an open protocol being adopted by the top DNS providers that enables providers to appl",
+      "sources": [
+        {
+          "title": "AWS source",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-supports-domain-connect/"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-12-18-aws-amazon-vpc-ipam-policies-now-support-network-load-",
+      "date": "2026-12-18",
+      "name": "Amazon VPC IPAM policies now support Network Load Balancers",
+      "vendor": "AWS",
+      "type": "pricing",
+      "summary": "<p>Amazon Virtual Private Cloud (VPC) IP Address Manager (IPAM) policies now let you control which public IPv4 addresses your internet-facing Network Load Balancers (NLBs) use. You can now centrally configure and enforce",
+      "sources": [
+        {
+          "title": "AWS source",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/vpc-ipam-policies-support-nlb/"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-12-18-aws-aws-interconnect-last-mile-launches-partner-discov",
+      "date": "2026-12-18",
+      "name": "AWS Interconnect - last mile launches partner discovery service",
+      "vendor": "AWS",
+      "type": "launch",
+      "summary": "<p>Today, AWS announced a discovery service for AWS Interconnect - last mile. You can now see which last mile providers can connect your location to AWS, without contacting them one by one. You can also compare their ins",
+      "sources": [
+        {
+          "title": "AWS source",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-discovery/"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-12-18-aws-amazon-bedrock-adds-claude-opus-5-5-in-region-supp",
+      "date": "2026-12-18",
+      "name": "Amazon Bedrock adds Claude Opus 5.5 in-region support in South Korea (Seoul)",
+      "vendor": "AWS",
+      "type": "upgrade",
+      "summary": "<p>Amazon Bedrock now adds in-region inference support for Claude Opus 5.5 in the Asia Pacific (Seoul) Region. Customers in regulated industries, including financial services, healthcare, and the public sector, can now u",
+      "sources": [
+        {
+          "title": "AWS source",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-opus-5-5-seoul/"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-12-18-aws-sagemaker-ai-inference-recommendations-adds-numeri",
+      "date": "2026-12-18",
+      "name": "SageMaker AI Inference Recommendations adds numeric performance targets",
+      "vendor": "AWS",
+      "type": "pricing",
+      "summary": "<p>Amazon SageMaker AI Generative AI Inference Recommendations now lets customers set numeric performance targets. Customers enter targets such as p90 end-to-end latency of 8,500 milliseconds or less, at least 20 request",
+      "sources": [
+        {
+          "title": "AWS source",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-ai-performance-targets/"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-12-18-crewai-1-15-53",
+      "date": "2026-12-18",
+      "name": "1.15.53",
+      "vendor": "CrewAI",
+      "type": "launch",
+      "summary": "<h2>What's Changed</h2>\n<h3>Features</h3>\n<ul>\n<li>Add optional <code>openpyxl</code> support for CrewAI.</li>\n<li>Add optional <code>pdfplumber</code> support for CrewAI.</li>\n<li>Move <code>instructor</code> into the C",
+      "sources": [
+        {
+          "title": "CrewAI source",
+          "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.53"
+        }
+      ],
+      "impact": 3,
+      "risk": 3,
+      "audience": "dev",
+      "tags": []
+    },
+    {
       "id": "2026-12-17-openai-elevated-errors-with-chatgpt-conversations",
       "date": "2026-12-17",
       "name": "Elevated errors with ChatGPT conversations",
@@ -839,240 +1073,6 @@
         {
           "title": "AWS source",
           "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-service-availability-updates/"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-12-15-aws-amazon-vpc-flow-logs-adds-support-for-aws-transit-",
-      "date": "2026-12-15",
-      "name": "Amazon VPC Flow Logs adds support for AWS Transit Gateway NAT, routing policy, and firewall context",
-      "vendor": "AWS",
-      "type": "launch",
-      "summary": "<p>Amazon VPC Flow Logs now makes it easier to operate and troubleshoot AWS Transit Gateway networks. To give you visibility into Transit Gateway's newest capabilities: <a href=\"https://aws.amazon.com/about-aws/whats-new",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/vpc-flow-logs-tgw-nat-routing-firewall/"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-12-15-aws-amazon-opensearch-service-multi-region-failover-ex",
-      "date": "2026-12-15",
-      "name": "Amazon OpenSearch Service multi-region failover expands to the AWS GovCloud (US) Regions",
-      "vendor": "AWS",
-      "type": "launch",
-      "summary": "<p>Amazon OpenSearch Service multi-region failover is now available in AWS GovCloud (US-East) and AWS GovCloud (US-West), enabling disaster recovery between those two Regions. Commercial deployments use supported commerc",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/opensearch-multi-region-failover-us/"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-12-15-aws-amazon-rds-is-now-available-in-aws-local-zones-in-",
-      "date": "2026-12-15",
-      "name": "Amazon RDS is now available in AWS Local Zones in Istanbul and Hanoi",
-      "vendor": "AWS",
-      "type": "pricing",
-      "summary": "<p>Amazon Relational Database Service (Amazon RDS) is now available in AWS Local Zones in Istanbul and Hanoi. Amazon RDS in AWS Local Zones helps you run managed databases close to your end users and meet data residency ",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-local-zones-istanbul-hanoi/"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-12-15-aws-aws-quick-extends-trusted-identity-propagation-to-",
-      "date": "2026-12-15",
-      "name": "AWS Quick extends trusted identity propagation to IAM-federated users",
-      "vendor": "AWS",
-      "type": "launch",
-      "summary": "<p>AWS Quick now supports trusted identity propagation for IAM-federated users. When users query data through the Amazon Redshift and Amazon Athena connectors, or retrieve content from Amazon Bedrock managed knowledge ba",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-extends-trusted-identity-propagation-iam-federated-users/"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-12-14-openai-is-insurance-the-answer",
-      "date": "2026-12-14",
-      "name": "Is insurance the answer?",
-      "vendor": "OpenAI",
-      "type": "pricing",
-      "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
-      "sources": [
-        {
-          "title": "OpenAI source",
-          "url": "https://openai.com/index/is-insurance-the-answer"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-12-14-openai-ollive-ai-keeps-agents-in-check-with-the-decisions",
-      "date": "2026-12-14",
-      "name": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "vendor": "OpenAI",
-      "type": "upgrade",
-      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
-      "sources": [
-        {
-          "title": "OpenAI source",
-          "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-12-14-openai-how-teams-across-mixi-build-software-with-codex",
-      "date": "2026-12-14",
-      "name": "How teams across MIXI build software with Codex",
-      "vendor": "OpenAI",
-      "type": "launch",
-      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
-      "sources": [
-        {
-          "title": "OpenAI source",
-          "url": "https://openai.com/business/customer-stories/mixi-codex"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-12-14-openai-elevated-error-rates-for-gpt-5-4-scale-tier-api-re",
-      "date": "2026-12-14",
-      "name": "Elevated error rates for GPT-5.4 Scale Tier API requests in the US region",
-      "vendor": "OpenAI",
-      "type": "upgrade",
-      "summary": "<b>Status: Resolved</b><br /><br />Customers using GPT-5.4 Scale Tier with US data residency experienced elevated rates of HTTP 503 (Service Unavailable) errors on API requests. Service has been restored, and the issue i",
-      "sources": [
-        {
-          "title": "OpenAI source",
-          "url": "https://status.openai.com//incidents/01M9VARJQ2DT0ARA9MM5PCSP4H"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-12-14-openai-elevated-error-rates-in-chatgpt-codex",
-      "date": "2026-12-14",
-      "name": "Elevated error rates in ChatGPT, Codex",
-      "vendor": "OpenAI",
-      "type": "launch",
-      "summary": "<b>Status: Resolved</b><br /><br />All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.<br /><br /><b>Affected components</b>\n          <ul>\n          <li>I",
-      "sources": [
-        {
-          "title": "OpenAI source",
-          "url": "https://status.openai.com//incidents/01M9RNR3B60NGC52DM88NQ673R"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-12-14-aws-amazon-cognito-launches-version-10-of-the-identity",
-      "date": "2026-12-14",
-      "name": "Amazon Cognito launches version 10 of the Identity SDK for JavaScript",
-      "vendor": "AWS",
-      "type": "launch",
-      "summary": "<p><a href=\"https://aws.amazon.com/cognito/\">Amazon Cognito</a> now provides version 10 of the Amazon Cognito Identity SDK for JavaScript. With it, you can add sign-up, sign-in, and session management to browser, server,",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-js-sdk-v10/"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-12-14-aws-aws-announces-general-availability-of-policy-based",
-      "date": "2026-12-14",
-      "name": "AWS announces general availability of Policy-Based Routing on AWS Transit Gateway",
-      "vendor": "AWS",
-      "type": "launch",
-      "summary": "<p>AWS Transit Gateway now supports Policy-Based Routing (PBR), giving network administrators granular control over how traffic is forwarded across their AWS network. With PBR, forwarding decisions can be based on a comb",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-transit-gateway-policy-based-routing/"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-12-14-aws-aws-network-firewall-now-detects-agentic-offensive",
-      "date": "2026-12-14",
-      "name": "AWS Network Firewall now detects Agentic Offensive Frameworks",
-      "vendor": "AWS",
-      "type": "launch",
-      "summary": "<p>AWS Network Firewall active threat defense managed rule groups now include indicators of compromise (IoCs) for numerous Agentic Offensive Frameworks (AOFs), including ARTEX, Cairn, CyberStrike, CyberStrike AI, HexStri",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-network-firewall-agentic-offensive-frameworks"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-12-14-aws-amazon-dynamodb-global-tables-with-multi-region-st",
-      "date": "2026-12-14",
-      "name": "Amazon DynamoDB global tables with multi-Region strong consistency now support converting single-Region tables with data",
-      "vendor": "AWS",
-      "type": "launch",
-      "summary": "<p><a href=\"https://docs.aws.amazon.com/dynamodb/\" rel=\"noopener noreferrer\" target=\"_blank\">Amazon DynamoDB</a> now supports converting an existing single-Region table that contains data into a global table with multi-R",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/dynamodb-mrsc-convert-tables-data/"
         }
       ],
       "impact": 5,
