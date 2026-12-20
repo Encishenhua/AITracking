@@ -1,6 +1,24 @@
 {
   "items": [
     {
+      "id": "2026-12-20-openai-elevated-errors-and-latency-across-several-apis",
+      "date": "2026-12-20",
+      "name": "Elevated errors and latency across several APIs",
+      "vendor": "OpenAI",
+      "type": "launch",
+      "summary": "<b>Status: Resolved</b><br /><br />All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.<br /><br /><b>Affected components</b>\n          <ul>\n          <li>C",
+      "sources": [
+        {
+          "title": "OpenAI source",
+          "url": "https://status.openai.com//incidents/01MA8FJX2WRMQ34T4AB3ATABZZ"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
       "id": "2026-12-18-openai-issue-creating-new-support-requests",
       "date": "2026-12-18",
       "name": "Issue creating new support requests",
@@ -1055,24 +1073,6 @@
         {
           "title": "AWS source",
           "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-fsx-lustre-cloudwatch-metrics/"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-12-15-aws-aws-service-availability-updates",
-      "date": "2026-12-15",
-      "name": "AWS Service Availability Updates",
-      "vendor": "AWS",
-      "type": "deprecation",
-      "summary": "<p>We're announcing availability changes to the following AWS services and features.</p>\n<p><strong>Services and features entering Sunset</strong></p>\n<p>The following services and features are entering sunset, and we ar",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-service-availability-updates/"
         }
       ],
       "impact": 5,
