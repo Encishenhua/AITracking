@@ -1,6 +1,78 @@
 {
   "items": [
     {
+      "id": "2026-12-22-aws-amazon-s3-tables-now-support-writing-rows-directly",
+      "date": "2026-12-22",
+      "name": "Amazon S3 Tables now support writing rows directly into Apache Iceberg tables in 9 additional AWS Regions",
+      "vendor": "AWS",
+      "type": "pricing",
+      "summary": "<p>You can now stream rows directly into Apache Iceberg tables in Amazon S3 Tables in 9 additional AWS Regions: US West (N. California), Canada (Central), Asia Pacific (Hong Kong, Hyderabad, Malaysia, Osaka, Thailand), a",
+      "sources": [
+        {
+          "title": "AWS source",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-tables-direct-streaming-ingestion-additional-regions/"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-12-22-aws-amazon-cognito-now-supports-shared-managed-login-b",
+      "date": "2026-12-22",
+      "name": "Amazon Cognito now supports shared managed login branding",
+      "vendor": "AWS",
+      "type": "upgrade",
+      "summary": "<p><a href=\"https://aws.amazon.com/cognito/\">Amazon Cognito</a> now supports assigning one managed login branding style and one set of terms documents to multiple application clients (app clients) in a user pool. Amazon ",
+      "sources": [
+        {
+          "title": "AWS source",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-shared-branding/"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-12-22-aws-amazon-s3-files-is-now-available-in-the-aws-europe",
+      "date": "2026-12-22",
+      "name": "Amazon S3 Files is now available in the AWS European Sovereign Cloud",
+      "vendor": "AWS",
+      "type": "upgrade",
+      "summary": "<p>Amazon S3 Files is now available in the AWS European Sovereign Cloud. S3 Files delivers a shared file system that connects any AWS compute resource directly with your data in Amazon S3. That means file-based applicati",
+      "sources": [
+        {
+          "title": "AWS source",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-files-european-sovereign-cloud/"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-12-22-aws-aws-organizations-now-protects-primary-email-with-",
+      "date": "2026-12-22",
+      "name": "AWS Organizations now protects primary email with multi-party approval",
+      "vendor": "AWS",
+      "type": "launch",
+      "summary": "<p>AWS Organizations now supports Multi-party approval for changes to the primary email address of your organizations’s management account. Until now, only the root user could change this email address, so whoever held t",
+      "sources": [
+        {
+          "title": "AWS source",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/multi-party-approval-primary-email/"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
       "id": "2026-12-21-openai-the-next-generation-of-game-development",
       "date": "2026-12-21",
       "name": "The next generation of game development",
@@ -209,6 +281,24 @@
         {
           "title": "AWS source",
           "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/workspaces-apps-privatelink-windows-byol/"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-12-21-aws-aws-network-security-manager-is-now-available-in-a",
+      "date": "2026-12-21",
+      "name": "AWS Network Security Manager is now available in AWS GovCloud (US) Regions",
+      "vendor": "AWS",
+      "type": "pricing",
+      "summary": "<p>Today, AWS announces the general availability of AWS Network Security Manager in AWS GovCloud (US).<br /> <br /> Network Security Manager features always-on security deployment automation that applies AWS WAF, and AWS",
+      "sources": [
+        {
+          "title": "AWS source",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/network-security-mgr-govcloud"
         }
       ],
       "impact": 5,
@@ -983,96 +1073,6 @@
         {
           "title": "AWS source",
           "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/security-hub-core-capabilities-no-cost/"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-12-16-aws-aws-iam-identity-center-now-supports-multiple-exte",
-      "date": "2026-12-16",
-      "name": "AWS IAM Identity Center now supports multiple external identity providers",
-      "vendor": "AWS",
-      "type": "launch",
-      "summary": "<p>AWS IAM Identity Center now lets you connect up to three external identity providers (IdPs) to a single IAM Identity Center instance. You can connect SAML 2.0 IdPs, such as Okta, Microsoft Entra ID, or Ping Identity, ",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-identity-center-multiple-idps/"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-12-16-aws-amazon-ec2-high-memory-u7i-instances-now-available",
-      "date": "2026-12-16",
-      "name": "Amazon EC2 High Memory U7i instances now available in AWS Asia Pacific (Thailand) region",
-      "vendor": "AWS",
-      "type": "upgrade",
-      "summary": "<p>Amazon EC2 High Memory U7i-8TB instances (u7i-8tb.112xlarge) are now available in the AWS Asia Pacific (Thailand) region. U7i instances are part of the AWS 7th generation and are powered by custom fourth generation In",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-u7i-instances-thailand/"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-12-16-aws-aws-clean-rooms-supports-larger-worker-types-up-to",
-      "date": "2026-12-16",
-      "name": "AWS Clean Rooms supports larger worker types up to 32 vCPU for PySpark",
-      "vendor": "AWS",
-      "type": "upgrade",
-      "summary": "<p>AWS Clean Rooms now supports <a href=\"https://docs.aws.amazon.com/clean-rooms/latest/userguide/run-jobs-with-analysis-template.html\" rel=\"noopener noreferrer\" target=\"_blank\">larger worker types</a> of up to 32 vCPUs ",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-clean-rooms-32-vcpu-worker-types-pyspark"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-12-16-aws-amazon-msk-replicator-is-now-available-in-aws-euro",
-      "date": "2026-12-16",
-      "name": "Amazon MSK Replicator is now available in AWS European Sovereign Cloud (Germany) region",
-      "vendor": "AWS",
-      "type": "pricing",
-      "summary": "<p>You can now use Amazon MSK Replicator in the AWS European Sovereign Cloud (Germany) region to replicate streaming data across <a href=\"https://aws.amazon.com/msk/\">Amazon MSK</a> clusters, and from external Apache Kaf",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-msk-replicator-additional-aws-region-european-sovereign-cloud"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-12-16-aws-amazon-emr-on-ec2-is-now-available-in-middle-east-",
-      "date": "2026-12-16",
-      "name": "Amazon EMR on EC2 is now available in Middle East (Saudi Arabia) and South America (Chile)",
-      "vendor": "AWS",
-      "type": "launch",
-      "summary": "<p>Amazon EMR on EC2 is now available in the Middle East (Saudi Arabia) and South America (Chile) AWS Regions, enabling customers in these geographies to run big data processing workloads closer to their data sources and",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/emr-ec2-saudi-arabia-chile/"
         }
       ],
       "impact": 5,
