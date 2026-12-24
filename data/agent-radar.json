@@ -1,6 +1,150 @@
 {
   "items": [
     {
+      "id": "2026-12-23-openai-a-sonnet-for-another-machine",
+      "date": "2026-12-23",
+      "name": "A Sonnet for Another Machine",
+      "vendor": "OpenAI",
+      "type": "launch",
+      "summary": "<p>OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.</p>",
+      "sources": [
+        {
+          "title": "OpenAI source",
+          "url": "https://openai.com/index/surprising-agent-behavior-in-eim1"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-12-23-aws-amazon-ecs-service-connect-now-supports-fips-mode-",
+      "date": "2026-12-23",
+      "name": "Amazon ECS Service Connect now supports FIPS mode for service-to-service communication",
+      "vendor": "AWS",
+      "type": "pricing",
+      "summary": "<p><a href=\"https://aws.amazon.com/ecs/\">Amazon Elastic Container Service (Amazon ECS)</a> Service Connect now supports Federal Information Processing Standard (FIPS) mode on AWS Fargate, Amazon EC2, and Amazon ECS Manag",
+      "sources": [
+        {
+          "title": "AWS source",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-service-connect-fipsmode/"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-12-23-aws-upgrade-bring-your-own-license-byol-workspaces-in-",
+      "date": "2026-12-23",
+      "name": "Upgrade Bring Your Own License (BYOL) WorkSpaces in place",
+      "vendor": "AWS",
+      "type": "launch",
+      "summary": "<p>AWS announces in-place upgrades for Windows 11&nbsp;Bring Your Own License (BYOL) WorkSpaces, so customers can move to a newer Windows version in place. Users keep their apps and data during the upgrade.</p> \n<p>The b",
+      "sources": [
+        {
+          "title": "AWS source",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/upgrade-windows-11-byol-workspaces/"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-12-23-aws-amazon-aurora-now-supports-postgresql-18-7-17-12-1",
+      "date": "2026-12-23",
+      "name": "Amazon Aurora now supports PostgreSQL 18.7, 17.12, 16.16, 15.20, and 14.25",
+      "vendor": "AWS",
+      "type": "pricing",
+      "summary": "<p><a href=\"https://aws.amazon.com/rds/aurora/\" rel=\"noopener noreferrer\" target=\"_blank\">Amazon Aurora PostgreSQL-Compatible Edition</a> now supports PostgreSQL versions 18.7, 17.12, 16.16, 15.20, and 14.25, which inclu",
+      "sources": [
+        {
+          "title": "AWS source",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-postgresql-18-7-17-12-16-16-15-20-14-25/"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-12-23-aws-amazon-ec2-m9g-instances-are-now-available-in-addi",
+      "date": "2026-12-23",
+      "name": "Amazon EC2 M9g instances are now available in additional regions",
+      "vendor": "AWS",
+      "type": "pricing",
+      "summary": "<p>Starting today, Amazon Elastic Compute Cloud (Amazon EC2) M9g, powered by AWS Graviton5 processors, are available in Europe (Stockholm. London, Paris). AWS Graviton5 processors are the fifth generation of custom-desig",
+      "sources": [
+        {
+          "title": "AWS source",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m9g-instances-additional-regions/"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-12-23-aws-amazon-ec2-c9g-instances-are-now-available-in-addi",
+      "date": "2026-12-23",
+      "name": "Amazon EC2 C9g instances are now available in additional regions",
+      "vendor": "AWS",
+      "type": "pricing",
+      "summary": "<p>Starting today, Amazon Elastic Compute Cloud (Amazon EC2) C9g instances are available in the Europe (Stockholm. London), US West (N. California) regions. These instances are powered by AWS Graviton5 processors, the fi",
+      "sources": [
+        {
+          "title": "AWS source",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-c9g-instances-additional-regions/"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-12-23-aws-claude-fable-5-2-and-mythos-5-2-now-available-on-a",
+      "date": "2026-12-23",
+      "name": "Claude Fable 5.2 and Mythos 5.2 now available on Amazon Bedrock with EU cross-Region inference",
+      "vendor": "AWS",
+      "type": "launch",
+      "summary": "<p>We're excited to announce that Anthropic's Claude Fable 5.2 and Claude Mythos 5.2 are now available on Amazon Bedrock with Europe (EU) geographic cross-Region inference. Customers with European data residency requirem",
+      "sources": [
+        {
+          "title": "AWS source",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-fable-mythos-bedrock-eu/"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-12-23-aws-aws-systems-manager-quick-setup-is-now-available-i",
+      "date": "2026-12-23",
+      "name": "AWS Systems Manager Quick Setup is now available in 15 additional AWS Regions",
+      "vendor": "AWS",
+      "type": "launch",
+      "summary": "<p>AWS Systems Manager Quick Setup is now available in 15 additional AWS Regions: Africa (Cape Town), Asia Pacific (Hong Kong), Asia Pacific (Taipei), Asia Pacific (Hyderabad), Asia Pacific (Jakarta), Asia Pacific (Melbo",
+      "sources": [
+        {
+          "title": "AWS source",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/systems-manager-quick-setup-15-regions/"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
       "id": "2026-12-22-aws-amazon-s3-tables-now-support-writing-rows-directly",
       "date": "2026-12-22",
       "name": "Amazon S3 Tables now support writing rows directly into Apache Iceberg tables in 9 additional AWS Regions",
@@ -65,6 +209,60 @@
         {
           "title": "AWS source",
           "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/multi-party-approval-primary-email/"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-12-22-aws-amazon-ec2-c9gd-instances-are-now-available-in-eur",
+      "date": "2026-12-22",
+      "name": "Amazon EC2 C9gd instances are now available in Europe (Stockholm)",
+      "vendor": "AWS",
+      "type": "pricing",
+      "summary": "<p>Amazon Elastic Compute Cloud (Amazon EC2) C9gd instances are now available in the Europe (Stockholm) region. These instances are powered by AWS Graviton5 processors, the fifth generation of custom-designed CPUs, which",
+      "sources": [
+        {
+          "title": "AWS source",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/c9gd-instances-europe-stockholm/"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-12-22-aws-amazon-ec2-c8id-instances-now-available-in-europe-",
+      "date": "2026-12-22",
+      "name": "Amazon EC2 C8id instances now available in Europe (Ireland) and Europe (London)",
+      "vendor": "AWS",
+      "type": "upgrade",
+      "summary": "<p>Amazon EC2 C8id instances with up to 22.8 TB of local NVMe-based SSD block-level storage are now available in Europe (Ireland) and Europe (London). C8id instances offer 3 times more vCPUs, memory, and local storage co",
+      "sources": [
+        {
+          "title": "AWS source",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c8id-instances-europe-regions/"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-12-22-aws-amazon-ses-now-supports-hybrid-post-quantum-tls-ke",
+      "date": "2026-12-22",
+      "name": "Amazon SES now supports hybrid post-quantum TLS key exchange",
+      "vendor": "AWS",
+      "type": "launch",
+      "summary": "<p>Amazon Simple Email Service (SES) now supports hybrid post-quantum key exchange using ML-KEM for TLS 1.3 connections to SES endpoints. This helps protect your email and API traffic against \"harvest now, decrypt later\"",
+      "sources": [
+        {
+          "title": "AWS source",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-supports-post-quantum-tls/"
         }
       ],
       "impact": 5,
@@ -875,204 +1073,6 @@
         {
           "title": "AWS source",
           "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-training-plans-ram-sharing/"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-12-17-aws-aws-waf-now-detects-agentic-offensive-framework-in",
-      "date": "2026-12-17",
-      "name": "AWS WAF now detects Agentic Offensive Framework infrastructure",
-      "vendor": "AWS",
-      "type": "pricing",
-      "summary": "<p>Today AWS WAF updated the IP reputation list managed rule group to help customers detect IP addresses associated with Agentic Offensive Frameworks (AOFs), including ARTEX, Cairn, CyberStrike, CyberStrike AI, HexStrike",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-detects-agentic-frameworks/"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-12-16-openai-some-private-plugin-skills-may-not-load-in-chatgpt",
-      "date": "2026-12-16",
-      "name": "Some private plugin skills may not load in ChatGPT",
-      "vendor": "OpenAI",
-      "type": "launch",
-      "summary": "<b>Status: Resolved</b><br /><br />All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.<br /><br /><b>Affected components</b>\n          <ul>\n          <li>P",
-      "sources": [
-        {
-          "title": "OpenAI source",
-          "url": "https://status.openai.com//incidents/01M9XP3AVEKE64AMNNWTR9T4TC"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-12-16-openai-delays-opening-and-sharing-files-in-chatgpt",
-      "date": "2026-12-16",
-      "name": "Delays opening and sharing files in ChatGPT",
-      "vendor": "OpenAI",
-      "type": "launch",
-      "summary": "<b>Status: Resolved</b><br /><br />All affected services are operating normally again. We’re sorry for the disruption, and we appreciate your patience.<br /><br /><b>Affected components</b>\n          <ul>\n          <li>F",
-      "sources": [
-        {
-          "title": "OpenAI source",
-          "url": "https://status.openai.com//incidents/01M9VE1PE09RNXST33PT0ZTXPT"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-12-16-aws-aws-identity-and-access-management-launches-cross-",
-      "date": "2026-12-16",
-      "name": "AWS Identity and Access Management launches Cross Organization Delegation and Access",
-      "vendor": "AWS",
-      "type": "launch",
-      "summary": "<p>AWS Partners, Managed Service Providers (MSPs), and central IT teams can now use Cross Organization Delegation and Access (CODA), a new feature of AWS Identity and Access Management, to securely manage multiple custom",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-crossorgdelegationaccess/"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-12-16-aws-amazon-workspaces-applications-introduces-workspac",
-      "date": "2026-12-16",
-      "name": "Amazon WorkSpaces Applications introduces WorkSpaces network optimization",
-      "vendor": "AWS",
-      "type": "launch",
-      "summary": "<p>Today, Amazon WorkSpaces Applications announced WorkSpaces network optimization, which will help in improving streaming responsiveness and stability for users who are far from the AWS Region where their fleets are hos",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-workspaces-applications-network-optimization/"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-12-16-aws-amazon-ec2-m8a-instances-now-available-in-the-euro",
-      "date": "2026-12-16",
-      "name": "Amazon EC2 M8a instances now available in the Europe (Stockholm) Region",
-      "vendor": "AWS",
-      "type": "pricing",
-      "summary": "<p>Starting today, general-purpose Amazon EC2 M8a instances are available in the AWS Europe (Stockholm) Region.&nbsp;M8a instances are powered by 5th Gen AMD EPYC processors (formerly code named Turin) with a maximum fre",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-stockholm/"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-12-16-aws-amazon-connect-customer-makes-it-easier-to-authent",
-      "date": "2026-12-16",
-      "name": "Amazon Connect Customer makes it easier to authenticate data requests in agentic CX designer",
-      "vendor": "AWS",
-      "type": "launch",
-      "summary": "<p>Amazon Connect Customer now makes it easier to use OAuth 2.0 with data requests in agentic CX designer, so you can securely connect your customer experiences to business systems. Data requests in agentic CX designer a",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-agentic-cx-oauth/"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-12-16-aws-amazon-rds-for-mariadb-supports-mariadb-minor-vers",
-      "date": "2026-12-16",
-      "name": "Amazon RDS for MariaDB supports MariaDB minor version 10.11.20, 11.4.14, 11.8.10, and 12.3.4",
-      "vendor": "AWS",
-      "type": "launch",
-      "summary": "<p>Starting today, <a href=\"https://aws.amazon.com/rds/mariadb/\" rel=\"noopener noreferrer\" target=\"_blank\">Amazon Relational Database Service (Amazon RDS) for MariaDB</a> supports MariaDB minor version 10.11.20, 11.4.14,",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-mariadb-community-versions/"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-12-16-aws-amazon-elasticache-now-supports-valkey-9-2",
-      "date": "2026-12-16",
-      "name": "Amazon ElastiCache now supports Valkey 9.2",
-      "vendor": "AWS",
-      "type": "pricing",
-      "summary": "<p><a href=\"https://aws.amazon.com/elasticache/\">Amazon ElastiCache</a> now supports Valkey 9.2, bringing the latest community-driven innovations from the Valkey open source project. Customers use ElastiCache to cache in",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-elasticache-valkey-9-2/"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-12-16-aws-amazon-ecs-managed-instances-now-supports-configur",
-      "date": "2026-12-16",
-      "name": "Amazon ECS Managed Instances now supports configuring Amazon EBS volume type, IOPS, and throughput",
-      "vendor": "AWS",
-      "type": "pricing",
-      "summary": "<p><a href=\"https://aws.amazon.com/ecs/\">Amazon Elastic Container Service</a> (Amazon ECS) Managed Instances now lets you configure the volume type, IOPS, and throughput of the Amazon Elastic Block Store (Amazon EBS) dat",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-managed-instance-ebs-configuration/"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-12-16-aws-aws-security-hub-now-includes-core-capabilities-at",
-      "date": "2026-12-16",
-      "name": "AWS Security Hub now includes core capabilities at no additional charge",
-      "vendor": "AWS",
-      "type": "pricing",
-      "summary": "<p>AWS Security Hub now offers a core set of capabilities at no additional charge. You no longer need the Security Hub Essentials plan to use Security Hub. Enable Security Hub to view, triage and respond to findings from",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/security-hub-core-capabilities-no-cost/"
         }
       ],
       "impact": 5,
