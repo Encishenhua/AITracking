@@ -1,6 +1,24 @@
 {
   "items": [
     {
+      "id": "2026-12-24-aws-amazon-ec2-m8a-instances-now-available-in-the-euro",
+      "date": "2026-12-24",
+      "name": "Amazon EC2 M8a instances now available in the Europe (London) Region",
+      "vendor": "AWS",
+      "type": "pricing",
+      "summary": "<p>Starting today, general-purpose Amazon EC2 M8a instances are available in the AWS Europe (London) Region. M8a instances are powered by 5th Gen AMD EPYC processors (formerly code named Turin) with a maximum frequency o",
+      "sources": [
+        {
+          "title": "AWS source",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-london/"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
       "id": "2026-12-23-openai-a-sonnet-for-another-machine",
       "date": "2026-12-23",
       "name": "A Sonnet for Another Machine",
@@ -1055,24 +1073,6 @@
         {
           "title": "AWS source",
           "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-deadline-cloud-now-supports-comfyui/"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-12-17-aws-amazon-sagemaker-ai-flexible-training-plans-now-su",
-      "date": "2026-12-17",
-      "name": "Amazon SageMaker AI Flexible Training Plans now support cross-account sharing with AWS RAM",
-      "vendor": "AWS",
-      "type": "launch",
-      "summary": "<p>Amazon SageMaker AI Flexible Training Plans now integrate with AWS Resource Access Manager (AWS RAM), so you can share a training plan you own with other AWS accounts in your organization. Teams in those accounts can ",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-training-plans-ram-sharing/"
         }
       ],
       "impact": 5,
