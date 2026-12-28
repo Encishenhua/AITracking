@@ -1,6 +1,24 @@
 {
   "items": [
     {
+      "id": "2026-12-27-crewai-1-15-56",
+      "date": "2026-12-27",
+      "name": "1.15.56",
+      "vendor": "CrewAI",
+      "type": "launch",
+      "summary": "<h2>What's Changed</h2>\n<h3>Features</h3>\n<ul>\n<li>Add model notes under LLM list items.</li>\n<li>Add individual settings for models in the LLM object.</li>\n</ul>\n<h3>Bug Fixes</h3>\n<ul>\n<li>Fix project files from replac",
+      "sources": [
+        {
+          "title": "CrewAI source",
+          "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.56"
+        }
+      ],
+      "impact": 3,
+      "risk": 3,
+      "audience": "dev",
+      "tags": []
+    },
+    {
       "id": "2026-12-26-crewai-1-15-55",
       "date": "2026-12-26",
       "name": "1.15.55",
@@ -1055,24 +1073,6 @@
         {
           "title": "AWS source",
           "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/polly-adds-six-languages-voices/"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-12-17-aws-amazon-connect-customer-now-supports-persisted-flo",
-      "date": "2026-12-17",
-      "name": "Amazon Connect Customer now supports persisted flow attributes",
-      "vendor": "AWS",
-      "type": "upgrade",
-      "summary": "<p>Amazon Connect Customer now supports persisted flow attributes, enabling you to capture information such as a customer verification result once and reuse it across your customer experience flows and modules during the",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-customer-persist-flow-attributes/"
         }
       ],
       "impact": 5,
