@@ -1,6 +1,42 @@
 {
   "items": [
     {
+      "id": "2026-12-29-aws-amazon-ec2-supports-organizations-and-ous-in-allow",
+      "date": "2026-12-29",
+      "name": "Amazon EC2 supports Organizations and OUs in Allowed AMIs",
+      "vendor": "AWS",
+      "type": "launch",
+      "summary": "<p>Amazon EC2 now allows customers to stamp their organization path onto Amazon Machine Images (AMIs), and use that path in Allowed AMIs to allowlist AMIs from an organization or organizational units (OUs). This makes it",
+      "sources": [
+        {
+          "title": "AWS source",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-allowed-ami-org/"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
+      "id": "2026-12-29-aws-amazon-connect-customer-now-lets-you-disable-after",
+      "date": "2026-12-29",
+      "name": "Amazon Connect Customer now lets you disable after contact work for individual agents",
+      "vendor": "AWS",
+      "type": "upgrade",
+      "summary": "<p>Amazon Connect Customer now lets contact center administrators disable After Contact Work (ACW) for individual agents, so an agent moves straight to the next contact as soon as one ends and the contact center runs lea",
+      "sources": [
+        {
+          "title": "AWS source",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-disable-acw/"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
       "id": "2026-12-28-aws-aws-quick-brings-flows-automation-research-upgrade",
       "date": "2026-12-28",
       "name": "AWS Quick brings Flows automation, research, upgraded agents, and a new web experience to AWS GovCloud (US-West)",
@@ -1037,42 +1073,6 @@
         {
           "title": "AWS source",
           "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c9g-m9g-instances-aws-asia-pacific-mumbai/"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-12-17-aws-amazon-workspaces-applications-adds-storage-connec",
-      "date": "2026-12-17",
-      "name": "Amazon WorkSpaces Applications adds storage connector re-authentication",
-      "vendor": "AWS",
-      "type": "launch",
-      "summary": "<p>Amazon WorkSpaces Applications now supports re-authentication for external storage connectors, allowing customers to require users to re-authenticate their Google Drive and Microsoft OneDrive credentials at the start ",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/appstream-2-0-storage-re-authentication/"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-12-17-aws-amazon-rds-for-db2-now-supports-cloudwatch-databas",
-      "date": "2026-12-17",
-      "name": "Amazon RDS for Db2 now supports CloudWatch Database Insights",
-      "vendor": "AWS",
-      "type": "pricing",
-      "summary": "<p>Amazon Relational Database Service (Amazon RDS) for Db2 now supports Amazon CloudWatch Database Insights – Standard and Advanced modes. You can now monitor your RDS for Db2 instances in one view, with curated dashboar",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-db2-cloudwatch-database-insights"
         }
       ],
       "impact": 5,
