@@ -37,6 +37,24 @@
       "tags": []
     },
     {
+      "id": "2026-12-29-aws-amazon-workspaces-now-supports-identity-and-access",
+      "date": "2026-12-29",
+      "name": "Amazon WorkSpaces now supports Identity and Access Management (IAM) roles for WorkSpaces Personal",
+      "vendor": "AWS",
+      "type": "pricing",
+      "summary": "<p>Amazon WorkSpaces Personal now supports AWS Identity and Access Management (IAM) roles, so a WorkSpace, or every WorkSpace in a directory, can access AWS services without long-term access keys stored on the desktop. P",
+      "sources": [
+        {
+          "title": "AWS source",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/workspaces-iam-roles-personal/"
+        }
+      ],
+      "impact": 5,
+      "risk": 3,
+      "audience": "enterprise",
+      "tags": []
+    },
+    {
       "id": "2026-12-28-aws-aws-quick-brings-flows-automation-research-upgrade",
       "date": "2026-12-28",
       "name": "AWS Quick brings Flows automation, research, upgraded agents, and a new web experience to AWS GovCloud (US-West)",
@@ -1055,24 +1073,6 @@
         {
           "title": "AWS source",
           "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-payment-threshold/"
-        }
-      ],
-      "impact": 5,
-      "risk": 3,
-      "audience": "enterprise",
-      "tags": []
-    },
-    {
-      "id": "2026-12-17-aws-amazon-ec2-c9g-c9gd-m9g-and-m9gd-instances-are-now",
-      "date": "2026-12-17",
-      "name": "Amazon EC2 C9g, C9gd, M9g, and M9gd instances are now available in AWS Asia Pacific (Mumbai) region",
-      "vendor": "AWS",
-      "type": "pricing",
-      "summary": "<p>Starting today, Amazon Elastic Compute Cloud (Amazon EC2) C9g, C9gd, M9g, and M9gd instances are available in the AWS Asia Pacific (Mumbai) region. These instances are powered by AWS Graviton5 processors, the fifth ge",
-      "sources": [
-        {
-          "title": "AWS source",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c9g-m9g-instances-aws-asia-pacific-mumbai/"
         }
       ],
       "impact": 5,
